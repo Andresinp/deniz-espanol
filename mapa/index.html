@@ -297,6 +297,31 @@ ul,ol{margin:0;padding:0;list-style:none}
   box-shadow:0 12px 40px -16px rgba(0,0,0,.5);max-width:calc(100vw - 32px)}
 .two p span{font-size:1.8rem}
 @media (prefers-reduced-motion: reduce){.toast,.two{transition:none}}
+/* ---------- imperfecto o indefinido (from Eda's page) ---------- */
+.ii-lead{font-size:20px}
+.ii-small{font-size:17px;color:var(--muted)}
+.ii-duo{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ii-c{border-radius:14px;padding:12px 14px;display:grid;gap:8px;align-content:start;font-size:17px;line-height:1.35}
+.ii-c h4{font:700 21px/1.15 var(--display)}
+.ii-c ul{display:grid;gap:4px;padding-left:18px;list-style:disc}
+.ii-c i{font-style:normal;font-weight:600}
+.ii-c .chip{font-size:15px;padding:3px 10px;background:var(--surface)}
+.ii-im{background:var(--imp-s)} .ii-in{background:var(--ind-s)}
+.ii-q > b{font:700 19px/1.2 var(--display)}
+.ii-t{border-collapse:collapse;width:100%;font-size:17px;line-height:1.3;background:var(--surface);border-radius:12px;overflow:hidden}
+.ii-t th,.ii-t td{text-align:left;padding:6px 10px;border-bottom:1px solid color-mix(in srgb,var(--ink) 9%,transparent);vertical-align:top}
+.ii-t thead th{font:700 13px/1.2 var(--body);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.ii-t tr:last-child td{border-bottom:0}
+.ii-t i{font-style:normal;color:var(--muted)}
+.ii-tag{display:inline-block;border-radius:999px;padding:2px 9px;font-size:14px;font-weight:700;white-space:nowrap}
+.ii-tag.im{background:var(--imp-s);color:var(--imp)} .ii-tag.in{background:var(--ind-s);color:var(--ind)}
+.ii-when{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ii-when > div{display:grid;gap:6px;align-content:start}
+.ii-when > div > b{font-size:14px;letter-spacing:.06em;text-transform:uppercase}
+.ii-when .ph{display:block;background:var(--surface);border-radius:10px;padding:6px 10px;font-size:18px;cursor:pointer}
+.ii-tr{background:var(--surface);border-radius:12px;padding:10px 14px;font-size:17px;line-height:1.4}
+.ii-tr summary{font-weight:700;cursor:pointer}
+.ii-tr p{margin-top:8px}
 /* ---------- futuro + block 7 ---------- */
 .tfu{color:var(--fut);font-weight:700}
 .cj.fut .e{color:var(--fut)}
@@ -530,6 +555,91 @@ ul,ol{margin:0;padding:0;list-style:none}
         <span class="chip ph" data-ins="tenía "><b>tenía</b></span>
       </div>
       <p class="warn">⚠︎ Antes <b class="tm2">iba</b> a yoga los lunes (siempre) · Ayer <b class="ti">fui</b> a yoga (una vez)</p>
+    </div>
+
+    <div class="card gr" id="k-ii">
+      <h3><span class="tm2">Imperfecto</span> o <span class="ti">indefinido</span> <small>¿la foto o el vídeo?</small></h3>
+      <p class="ii-lead">Cuando cuentas algo del pasado, alternas dos cosas: <b class="tm2">el escenario</b> (la foto) y <b class="ti">lo que pasó</b> (el vídeo).</p>
+      <div class="ii-duo">
+        <div class="ii-c ii-im">
+          <h4 class="tm2">📷 La foto · imperfecto</h4>
+          <ul>
+            <li>cómo era: <i>El restaurante <b class="tm2">era</b> precioso.</i></li>
+            <li>qué había: <i><b class="tm2">Había</b> mucha gente.</i></li>
+            <li>tiempo, hora: <i><b class="tm2">Hacía</b> frío. <b class="tm2">Eran</b> las dos.</i></li>
+            <li>cómo me sentía: <i><b class="tm2">Estaba</b> cansada.</i></li>
+            <li>costumbres: <i>Siempre <b class="tm2">iba</b> a Bebek.</i></li>
+            <li>acción en curso: <i><b class="tm2">Estaba</b> cenando…</i></li>
+          </ul>
+          <div class="chips"><span class="chip ph" data-ins="antes ">antes</span><span class="chip ph" data-ins="siempre ">siempre</span><span class="chip ph" data-ins="todos los veranos ">todos los veranos</span><span class="chip ph" data-ins="cuando era pequeña, ">cuando era pequeña</span><span class="chip ph" data-ins="mientras ">mientras</span><span class="chip ph" data-ins="normalmente ">normalmente</span></div>
+        </div>
+        <div class="ii-c ii-in">
+          <h4 class="ti">🎬 El vídeo · indefinido</h4>
+          <ul>
+            <li>lo que pasó, en orden: <i><b class="ti">Fui</b>, <b class="ti">pedí</b>, <b class="ti">pagué</b>.</i></li>
+            <li>lo que interrumpe: <i>…cuando <b class="ti">llegó</b> Alvi.</i></li>
+            <li>gente que conocí: <i><b class="ti">Conocí</b> a…</i></li>
+            <li>cuántas veces: <i><b class="ti">Fui</b> a Barcelona dos veces.</i></li>
+            <li>mi opinión final: <i>La fiesta <b class="ti">fue</b> genial.</i></li>
+          </ul>
+          <div class="chips"><span class="chip ph" data-ins="ayer ">ayer</span><span class="chip ph" data-ins="anoche ">anoche</span><span class="chip ph" data-ins="el sábado ">el sábado</span><span class="chip ph" data-ins="de repente ">de repente</span><span class="chip ph" data-ins="una vez ">una vez</span><span class="chip ph" data-ins="en septiembre ">en septiembre</span></div>
+        </div>
+      </div>
+
+      <span class="lab">pregúntate</span>
+      <div class="ii-duo">
+        <div class="ii-c ii-im ii-q">
+          <b class="tm2">¿Es la foto?</b>
+          <ul><li>¿Describo el sitio, la gente, el tiempo, la hora?</li><li>¿Digo cómo me sentía?</li><li>¿En inglés: <i>used to / would</i>?</li><li>¿En inglés: <i>was …-ing</i>?</li></ul>
+          <b class="tm2">Sí → imperfecto</b>
+        </div>
+        <div class="ii-c ii-in ii-q">
+          <b class="ti">¿Es el vídeo?</b>
+          <ul><li>¿Pasó una vez, en un momento concreto?</li><li>¿La historia avanza? (<i>and then…</i>)</li><li>¿Llega «de repente»?</li><li>¿Sé cuántas veces?</li></ul>
+          <b class="ti">Sí → indefinido</b>
+        </div>
+      </div>
+
+      <span class="lab">del inglés al español</span>
+      <p class="ii-small">Ojo: el <i>simple past</i> («I went», «I was») puede ser los dos. Mira la frase entera.</p>
+      <table class="ii-t">
+        <thead><tr><th>In English…</th><th></th><th>Ejemplo</th></tr></thead>
+        <tbody>
+          <tr><td><i>I <b>used to</b> / I <b>would</b></i></td><td><span class="ii-tag im">imp.</span></td><td>En Estambul <b class="tm2">iba</b> al Bósforo.</td></tr>
+          <tr><td><i>I <b>was</b> …<b>-ing</b></i></td><td><span class="ii-tag im">imp.</span></td><td><b class="tm2">Estaba</b> estudiando.</td></tr>
+          <tr><td><i><b>while</b>…</i></td><td><span class="ii-tag im">imp.</span></td><td>Mientras <b class="tm2">esperaba</b>…</td></tr>
+          <tr><td><i><b>when I was</b> a kid / 15</i></td><td><span class="ii-tag im">imp.</span></td><td>Cuando <b class="tm2">tenía</b> quince años…</td></tr>
+          <tr><td><i><b>there was</b> / <b>it was</b> cold</i></td><td><span class="ii-tag im">imp.</span></td><td><b class="tm2">Había</b> gente. <b class="tm2">Hacía</b> frío.</td></tr>
+          <tr><td><i><b>yesterday, last</b> Saturday</i></td><td><span class="ii-tag in">indef.</span></td><td>Anoche <b class="ti">salí</b> de copas.</td></tr>
+          <tr><td><i><b>suddenly</b></i></td><td><span class="ii-tag in">indef.</span></td><td>De repente <b class="ti">vi</b> a mi ex.</td></tr>
+          <tr><td><i><b>once, twice</b></i></td><td><span class="ii-tag in">indef.</span></td><td><b class="ti">Fui</b> a Valencia una vez.</td></tr>
+          <tr><td><i><b>for</b> 3 years (finished)</i></td><td><span class="ii-tag in">indef.</span></td><td><b class="ti">Viví</b> en Estambul … años.</td></tr>
+          <tr><td><i><b>and then</b>…</i></td><td><span class="ii-tag in">indef.</span></td><td>Pagamos y luego <b class="ti">fuimos</b> a…</td></tr>
+        </tbody>
+      </table>
+
+      <span class="lab">estaba… cuando…</span>
+      <div class="ii-when">
+        <div><b class="tm2">fondo · imperfecto</b><span class="ph" data-ins="Estaba en clase en el IE cuando ">Estaba en clase en el IE cuando…</span><span class="ph" data-ins="Estaba cenando con Alvi cuando ">Estaba cenando con Alvi cuando…</span><span class="ph" data-ins="Volvía a Goya en metro cuando ">Volvía a Goya en metro cuando…</span></div>
+        <div><b class="ti">lo que interrumpe · indefinido</b><span class="ph" data-ins="sonó mi móvil. ">…sonó mi móvil.</span><span class="ph" data-ins="empezó a llover. ">…empezó a llover.</span><span class="ph" data-ins="vi a ">…vi a…</span></div>
+      </div>
+
+      <span class="lab">mismo verbo, otra idea</span>
+      <table class="ii-t">
+        <tbody>
+          <tr><td><b class="tm2">conocía</b> = <i>I knew (someone)</i></td><td><b class="ti">conocí</b> = <i>I met (first time)</i></td></tr>
+          <tr><td><b class="tm2">sabía</b> = <i>I knew (something)</i></td><td><b class="ti">supe</b> = <i>I found out</i></td></tr>
+          <tr><td><b class="tm2">tenía</b> = <i>I had (state)</i></td><td><b class="ti">tuve</b> = <i>I got / had (event)</i></td></tr>
+        </tbody>
+      </table>
+
+      <details class="ii-tr" lang="tr"><summary>🇹🇷 Türkçe açıklama · Foto mu, video mu?</summary>
+        <p><b class="tm2">Foto = imperfecto.</b> Geçmişteki sahneyi anlatır: yer nasıldı, hava nasıldı, kim vardı, ne hissediyordun, hep ne yapardın. Türkçedeki <i>-iyordu</i> (ders çalışıyordum) ve alışkanlık bildiren <i>-irdi</i> (her yaz Bodrum'a giderdik) çoğunlukla imperfecto olur.</p>
+        <p><b class="ti">Video = indefinido.</b> Olan olayları sırayla anlatır: ne oldu, sonra ne oldu. Bir kere olan, bitmiş eylemler. Türkçedeki <i>-di</i> gibi: Dün Malasaña'ya gittim, birden eski sevgilimi gördüm.</p>
+        <p><b>Dikkat:</b> Türkçede <i>-di</i> bazen fotoğraf olur. Bir şeyi <b>tarif ediyorsan</b> (<i>güzeldi, soğuktu, kalabalıktı, vardı, yoktu</i>), İspanyolcada <b class="tm2">imperfecto</b>: «Hava soğuktu» = <b class="tm2">Hacía</b> frío · «Çok insan vardı» = <b class="tm2">Había</b> mucha gente · «Param yoktu» = No <b class="tm2">tenía</b> dinero.</p>
+        <p><b>Estaba… cuando…</b>: <i>cuando</i>'dan önceki kısım imperfecto (<i>-iyordum / -irken</i>), sonraki kısım indefinido (<i>-di</i>). Kütüphanede ders çalışırken telefonum çaldı = <b class="tm2">Estaba estudiando</b> cuando <b class="ti">sonó</b> mi móvil.</p>
+        <p>Önemli olan ek değil, anlam: sahne mi, olay mı?</p>
+      </details>
     </div>
 
     <div class="card k6" id="k-antes">
@@ -885,6 +995,7 @@ ul,ol{margin:0;padding:0;list-style:none}
     <button type="button" data-go="k-perf" data-k="gr">Perfecto</button>
     <button type="button" data-go="k-indef" data-k="gr">Indefinido</button>
     <button type="button" data-go="k-imp" data-k="gr">Imperfecto</button>
+    <button type="button" data-go="k-ii" data-k="gr">¿Imp. o indef.?</button>
     <button type="button" data-go="k-fut" data-k="gr">Futuro</button>
     <button type="button" data-go="k-sem" data-k="b1">1 · Mi semana</button>
     <button type="button" data-go="k-exp" data-k="b2">2 · ¿Alguna vez?</button>
@@ -1075,7 +1186,7 @@ function search(b){
 }
 
 /* ---- mini dictionary EN ⇄ ES (A1 words for these texts; anything else → WordReference) ---- */
-const DICT=`el día|day;la semana|week;el fin de semana|weekend;el mes|month;el año|year;hoy|today;ayer|yesterday;mañana|tomorrow;la mañana|morning;la tarde|afternoon, evening;la noche|night;anoche|last night;ahora|now;antes|before;después|after, later;luego|then;siempre|always;nunca|never;a veces|sometimes;normalmente|usually;todos los días|every day;temprano|early;tarde|late;pronto|soon;todavía|still, yet;ya|already;
+const DICT=`el día|day;la semana|week;el fin de semana|weekend;el mes|month;el año|year;hoy|today;ayer|yesterday;mañana|tomorrow;la mañana|morning;la tarde|afternoon, evening;la noche|night;anoche|last night;mientras|while;de repente|suddenly;una vez|once;dos veces|twice;ahora|now;antes|before;después|after, later;luego|then;siempre|always;nunca|never;a veces|sometimes;normalmente|usually;todos los días|every day;temprano|early;tarde|late;pronto|soon;todavía|still, yet;ya|already;
 el lunes|Monday;el martes|Tuesday;el miércoles|Wednesday;el jueves|Thursday;el viernes|Friday;el sábado|Saturday;el domingo|Sunday;el verano|summer;el invierno|winter;la primavera|spring;el otoño|autumn, fall;
 la casa|house, home;el piso|flat, apartment;la habitación|room, bedroom;la cocina|kitchen;el baño|bathroom;la ciudad|city;el barrio|neighbourhood;la calle|street;la plaza|square;el parque|park;el río|river;el mar|sea;la playa|beach;el puente|bridge;la torre|tower;el museo|museum;la iglesia|church;la mezquita|mosque;el mercado|market;la tienda|shop;el supermercado|supermarket;el centro comercial|shopping mall;la farmacia|pharmacy;el hospital|hospital;el banco|bank;el restaurante|restaurant;el bar|bar;la cafetería|café;el gimnasio|gym;la universidad|university;la clase|class;el trabajo|work, job;la oficina|office;la estación|station;el aeropuerto|airport;el metro|metro, subway;el autobús|bus;el tren|train;el avión|plane;el coche|car;el taxi|taxi;el barco|boat, ferry;la bici|bike;
 el desayuno|breakfast;la comida|lunch, food;la cena|dinner;el café|coffee;el té|tea;el agua|water;la leche|milk;el zumo|juice;la cerveza|beer;el vino|wine;el pan|bread;el queso|cheese;el huevo|egg;la carne|meat;el pollo|chicken;el pescado|fish (food);la fruta|fruit;la manzana|apple;la naranja|orange;el plátano|banana;la verdura|vegetables;la ensalada|salad;el arroz|rice;la pasta|pasta;la sopa|soup;el bocadillo|sandwich (baguette);la tortilla|Spanish omelette;el jamón|ham;el chocolate|chocolate;el helado|ice cream;la tarta|cake;el azúcar|sugar;la sal|salt;
