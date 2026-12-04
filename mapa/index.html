@@ -356,7 +356,6 @@ ul,ol{margin:0;padding:0;list-style:none}
 
 /* ---------- bloque 8 · historia con viñetas ---------- */
 :root{--b8:#5d6b1f;--b8-s:#eef1d8}
-#hist{grid-column:1/-1;display:grid;grid-template-columns:1fr 1.9fr;gap:40px;align-items:start}
 .k8 .sec .kick,.k8 h2{color:var(--b8)} .k8{border-top:8px solid var(--b8)}
 .w8 .n{background:var(--b8)} .w8 h3{color:var(--b8)} .w8{background:color-mix(in srgb,var(--b8-s) 55%,var(--surface))}
 .nav .go button[data-k="b8"]{background:var(--b8-s)}
@@ -411,6 +410,64 @@ ul,ol{margin:0;padding:0;list-style:none}
 .vg-m{background:var(--b8-s);border-radius:14px;padding:10px 16px;font-size:18px}
 .vg-m summary{cursor:pointer;font-weight:700;color:var(--b8)}
 .vg-m p{margin:10px 0 0;line-height:1.7}
+
+/* ---------- 5 columns: el pasado · bloques · texto · bloques · historia ---------- */
+#board{grid-template-columns:980px 740px 1040px 740px 1620px}
+#info{grid-column:2/5;grid-row:1;grid-template-columns:.9fr 1.55fr 1fr}
+#c-left{grid-column:2;grid-row:2} #c-mid{grid-column:3;grid-row:2} #c-right{grid-column:4;grid-row:2}
+#gusta{grid-column:2/5;grid-row:3}
+#c-past{grid-column:1;grid-row:1/4} #c-story{grid-column:5;grid-row:1/4}
+/* irregulars */
+.irg{display:grid;grid-template-columns:.85fr 1.75fr 1.1fr;gap:10px}
+.it{border-collapse:collapse;font-size:15px;line-height:1.45}
+.it td,.it th{padding:0 4px;text-align:left} .it td:first-child{color:var(--muted)} .it th{font:700 12px/1.6 var(--body);text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+.ind3{display:grid;grid-template-columns:auto auto auto auto;gap:4px;align-items:center}
+.ind3 .plus{font:700 22px var(--display);color:var(--ind)}
+.it.end td,.it.fui td{color:var(--ind)} .it.fui{background:var(--ind-s);border-radius:8px} .it.end td:first-child,.it.fui td:first-child{color:var(--ind)}
+.it.imt td:first-child{font-size:13px}
+.pc.pf .it b{color:var(--per)} .pc.in .it b{color:var(--ind)} .pc.im .it b{color:var(--imp)}
+.p3v.sm{font-size:13px;width:auto} .p3v.sm th,.p3v.sm td{padding:2px 8px}
+/* Turkish */
+.trl{margin:0;font-size:15px;line-height:1.4;color:#5b4a2e;background:#fff7e3;border-radius:8px;padding:6px 9px}
+.trl i{font-style:italic}
+.trs{display:block;font-size:14px;color:#5b4a2e;font-style:italic;margin-top:4px}
+.tr-b{font-size:17px}
+/* never have I ever */
+.nv-sub{margin:0;font-size:20px;color:var(--muted)}
+.nv-f{font-size:19px;background:var(--per-s);border-radius:12px;padding:8px 14px}
+.nv-b{display:flex;flex-wrap:wrap;gap:6px}
+.nv-b .chip{font-size:16px;padding:3px 10px} .nv-b .chip b{color:var(--per)} .nv-b .chip i{font-style:normal;color:var(--muted);font-size:13px;margin-left:5px}
+.nv-b .nv-st{background:var(--per);color:#fff;border-color:var(--per);font-weight:700}
+.nv-a .chip{font-size:17px}
+/* antes y ahora photos */
+.ant{display:grid;grid-template-columns:1fr 300px;gap:18px;align-items:start}
+.ant-ph{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.ant-ph figure{margin:0;border-radius:12px;overflow:hidden;background:var(--paper)}
+.ant-ph img{display:block;width:100%;height:200px;object-fit:cover;object-position:top}
+.ant-ph figcaption{font:700 13px/1.8 var(--body);text-align:center;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.ant-n{margin:6px 0;font-size:16px;color:var(--muted)}
+.ant-r .chips{gap:5px} .ant-r .chip{font-size:15px;padding:3px 10px}
+.ant-r .chip.im b{color:var(--imp)} .ant-r .chip.pr b{color:var(--pre)}
+/* voice + correction (from Eda's Coco page) */
+.rec{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+.recb{font:800 28px/1 var(--display);border:0;border-radius:999px;padding:20px 34px;cursor:pointer;background:var(--ind);color:#fff;min-height:68px}
+.recb.on{background:var(--ink);animation:pulse 1.4s ease-in-out infinite}
+@keyframes pulse{50%{transform:scale(1.04)}}
+.clk{font:800 48px/1 var(--display);font-variant-numeric:tabular-nums}
+.note{font-size:18px;color:var(--muted);margin:0}
+.live{min-height:1.5em;color:var(--muted);font-style:italic;margin:0}
+.dh{font-size:24px;font-weight:800;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin:6px 0 0}
+.dh small{font:400 17px/1.3 var(--body);color:var(--muted)}
+.fixb{font:800 24px/1 var(--display);border:0;border-radius:999px;padding:18px 28px;cursor:pointer;background:var(--pre);color:#fff;justify-self:start;min-height:60px}
+.fixb:disabled{opacity:.6;cursor:default}
+.fixbox{display:grid;gap:14px;border-top:2px dashed var(--line);padding-top:16px}
+.fixtext{font-size:21px;line-height:1.85;background:var(--board);border-radius:12px;padding:16px 20px;white-space:pre-wrap}
+.fixtext s{color:var(--ind);text-decoration-thickness:2px}
+.fixtext ins{text-decoration:none;color:var(--pre);font-weight:700;background:var(--pre-s);border-radius:5px;padding:0 4px;margin-left:3px}
+.err{display:grid;gap:8px;margin:0;padding:0;list-style:none}
+.err li{display:grid;grid-template-columns:1fr 1fr;gap:12px;font-size:19px;align-items:baseline;border-bottom:1px solid var(--line);padding-bottom:8px}
+.err li:last-child{border-bottom:0} .err s{color:var(--muted);text-decoration-thickness:2px}
+.fixl .ok{color:var(--pre);font-weight:700} .fixl small{display:block;color:var(--muted);font-size:16px;line-height:1.35}
 </style>
 </head>
 <body>
@@ -420,7 +477,7 @@ ul,ol{margin:0;padding:0;list-style:none}
   <span class="ttl">Mi semana en Madrid · mapa de escritura</span>
   <div class="dict" id="dict"><span class="dico">📖</span><input id="dq" type="search" placeholder="Diccionario · English ⇄ español" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="search" aria-label="Diccionario inglés español">
     <div class="dres" id="dres" hidden><div class="dh"><span id="dhl">Toca una palabra: va a tu texto</span></div><div class="dl" id="dl"></div><a class="wr" id="dwr" target="_blank" rel="noopener">WordReference ↗</a></div></div>
-  <button class="btn main" data-go="k-write" type="button">✍︎ Mis textos</button>
+  <button class="btn main" data-go="k-write" type="button">✍︎ Mi texto</button>
 </div>
 
 <div id="view" aria-label="Mapa: arrastra para moverte, pellizca para hacer zoom">
@@ -428,7 +485,7 @@ ul,ol{margin:0;padding:0;list-style:none}
 
   <!-- ================= TOP BAND · the verbs ================= -->
   <div id="info">
-    <div class="band-h"><h2>Los verbos</h2><p><span class="tp">presente</span> · <span class="tf">pretérito perfecto</span> · <span class="ti">pretérito indefinido</span></p></div>
+    <div class="band-h"><h2>Los verbos</h2><p><span class="tp">presente</span> · <span class="tfu">futuro</span> · el pasado, a la izquierda ←</p></div>
 
     <div class="card gr" id="k-pres">
       <h3>Presente <small>regular</small></h3>
@@ -467,56 +524,35 @@ ul,ol{margin:0;padding:0;list-style:none}
       <p class="warn">⚠︎ <s>yo quero</s> → yo qu<span class="v">ie</span>ro · <s>nosotros puedemos</s> → nosotros podemos</p>
     </div>
 
-    <div class="card gr" id="k-perf">
-      <h3><span class="tf">Pretérito perfecto</span></h3>
-      <p class="formula"><span class="tf">haber</span> + <span class="tf">-ado / -ido</span></p>
-      <table class="cj per">
-        <tbody>
-          <tr><th>yo</th><td><span class="e">he</span></td><td rowspan="6" style="vertical-align:middle;color:var(--per)">habl<b>ado</b><br>com<b>ido</b><br>viv<b>ido</b></td></tr>
-          <tr><th>tú</th><td><span class="e">has</span></td></tr>
-          <tr><th>él, ella</th><td><span class="e">ha</span></td></tr>
-          <tr><th>nosotros</th><td><span class="e">hemos</span></td></tr>
-          <tr><th>vosotros</th><td><span class="e">habéis</span></td></tr>
-          <tr><th>ellos, ellas</th><td><span class="e">han</span></td></tr>
-        </tbody>
-      </table>
-      <span class="lab">irregulares</span>
-      <div class="chips">
-        <span class="chip ph" data-ins="he hecho "><b>hecho</b><i>hacer</i></span>
-        <span class="chip ph" data-ins="he visto "><b>visto</b><i>ver</i></span>
-        <span class="chip ph" data-ins="he dicho "><b>dicho</b><i>decir</i></span>
-        <span class="chip ph" data-ins="he escrito "><b>escrito</b><i>escribir</i></span>
-        <span class="chip ph" data-ins="he vuelto "><b>vuelto</b><i>volver</i></span>
-        <span class="chip ph" data-ins="he puesto "><b>puesto</b><i>poner</i></span>
-        <span class="chip ph" data-ins="he abierto "><b>abierto</b><i>abrir</i></span>
-      </div>
-      <p class="note">hoy · esta semana · alguna vez · nunca</p>
-    </div>
 
-    <div class="card gr" id="k-indef">
-      <h3><span class="ti">Pretérito indefinido</span></h3>
-      <table class="cj ind">
-        <thead><tr><th></th><th class="big">-ar</th><th class="big">-er / -ir</th></tr></thead>
+    <div class="card gr" id="k-fut">
+      <h3><span class="tfu">Futuro simple</span> <small>mañana · el año que viene</small></h3>
+      <p class="fu-f">infinitivo + <span class="e">é · ás · á · emos · éis · án</span></p>
+      <table class="cj fut">
+        <thead><tr><th></th><th class="big">viajar</th><th class="big">vivir</th></tr></thead>
         <tbody>
-          <tr><th>yo</th><td>habl<span class="e">é</span></td><td>com<span class="e">í</span></td></tr>
-          <tr><th>tú</th><td>habl<span class="e">aste</span></td><td>com<span class="e">iste</span></td></tr>
-          <tr><th>él, ella</th><td>habl<span class="e">ó</span></td><td>com<span class="e">ió</span></td></tr>
-          <tr><th>nosotros</th><td>habl<span class="e">amos</span></td><td>com<span class="e">imos</span></td></tr>
-          <tr><th>vosotros</th><td>habl<span class="e">asteis</span></td><td>com<span class="e">isteis</span></td></tr>
-          <tr><th>ellos, ellas</th><td>habl<span class="e">aron</span></td><td>com<span class="e">ieron</span></td></tr>
+          <tr><th>yo</th><td>viajar<span class="e">é</span></td><td>vivir<span class="e">é</span></td></tr>
+          <tr><th>tú</th><td>viajar<span class="e">ás</span></td><td>vivir<span class="e">ás</span></td></tr>
+          <tr><th>él, ella</th><td>viajar<span class="e">á</span></td><td>vivir<span class="e">á</span></td></tr>
+          <tr><th>nosotros</th><td>viajar<span class="e">emos</span></td><td>vivir<span class="e">emos</span></td></tr>
+          <tr><th>vosotros</th><td>viajar<span class="e">éis</span></td><td>vivir<span class="e">éis</span></td></tr>
+          <tr><th>ellos, ellas</th><td>viajar<span class="e">án</span></td><td>vivir<span class="e">án</span></td></tr>
         </tbody>
       </table>
-      <span class="lab">irregulares · yo</span>
+      <span class="lab">irregulares · misma terminación</span>
       <div class="chips">
-        <span class="chip ph" data-ins="fui "><b>fui</b><i>ir / ser</i></span>
-        <span class="chip ph" data-ins="hice "><b>hice</b><i>hacer</i></span>
-        <span class="chip ph" data-ins="tuve "><b>tuve</b><i>tener</i></span>
-        <span class="chip ph" data-ins="estuve "><b>estuve</b><i>estar</i></span>
-        <span class="chip ph" data-ins="pude "><b>pude</b><i>poder</i></span>
-        <span class="chip ph" data-ins="vi "><b>vi</b><i>ver</i></span>
-        <span class="chip ph" data-ins="fue "><b>fue</b><i>él, ella: ir / ser</i></span>
+        <span class="chip ph" data-ins="tendré "><b>tendré</b><i>tener</i></span>
+        <span class="chip ph" data-ins="haré "><b>haré</b><i>hacer</i></span>
+        <span class="chip ph" data-ins="podré "><b>podré</b><i>poder</i></span>
+        <span class="chip ph" data-ins="saldré "><b>saldré</b><i>salir</i></span>
+        <span class="chip ph" data-ins="vendré "><b>vendré</b><i>venir</i></span>
+        <span class="chip ph" data-ins="querré "><b>querré</b><i>querer</i></span>
+        <span class="chip ph" data-ins="sabré "><b>sabré</b><i>saber</i></span>
+        <span class="chip ph" data-ins="pondré "><b>pondré</b><i>poner</i></span>
+        <span class="chip ph" data-ins="diré "><b>diré</b><i>decir</i></span>
+        <span class="chip ph" data-ins="habrá "><b>habrá</b><i>hay</i></span>
       </div>
-      <p class="note">ayer · el lunes · la semana pasada · en 2024</p>
+      <p class="warn">⚠︎ Tilde: viajar<b class="tfu">é</b>, comer<b class="tfu">á</b>… pero viajar<b class="tfu">emos</b> sin tilde</p>
     </div>
   </div>
 
@@ -565,28 +601,11 @@ ul,ol{margin:0;padding:0;list-style:none}
       </div>
     </div>
 
-    <div class="card k2" id="k-exp">
-      <div class="sec"><span class="kick">Bloque 2 · pretérito perfecto</span><h2>¿Alguna vez…?</h2></div>
-      <div class="ynbox"><div class="ynh"><b>YO NUNCA</b><span>never have I ever</span></div>
-        <div class="yns"><span class="yn ph" data-ins="¿Te has enamorado alguna vez? ">¿Te has enamorado alguna vez?</span><span class="yn ph" data-ins="¿Has besado a alguien en la primera cita? ">¿Has besado a alguien en la primera cita?</span><span class="yn ph" data-ins="¿Has tenido una cita por una app? ">¿Has tenido una cita por una app?</span><span class="yn ph" data-ins="¿Has mirado el Instagram de tu ex? ">¿Has mirado el Instagram de tu ex?</span><span class="yn ph" data-ins="¿Has enviado un mensaje a la persona equivocada? ">¿Has enviado un mensaje a la persona equivocada?</span><span class="yn ph" data-ins="¿Has olvidado el nombre de alguien en una cita? ">¿Has olvidado el nombre de alguien en una cita?</span><span class="yn ph" data-ins="¿Has llorado con una película? ">¿Has llorado con una película?</span><span class="yn ph" data-ins="¿Has mentido a tu madre? ">¿Has mentido a tu madre?</span><span class="yn ph" data-ins="¿Has bailado encima de una mesa? ">¿Has bailado encima de una mesa?</span><span class="yn ph" data-ins="¿Has dormido en un aeropuerto? ">¿Has dormido en un aeropuerto?</span><span class="yn ph" data-ins="¿Has cantado en la ducha? ">¿Has cantado en la ducha?</span><span class="yn ph" data-ins="¿Has hecho un vídeo para TikTok? ">¿Has hecho un vídeo para TikTok?</span></div></div>
-      <span class="lab">responde</span>
-      <ul class="ls">
-        <li class="ph" data-ins="Sí, una vez. ">Sí, una vez.</li>
-        <li class="ph" data-ins="Sí, muchas veces. ">Sí, muchas veces. 🙈</li>
-        <li class="ph" data-ins="No, nunca. ">No, nunca.</li>
-        <li class="ph" data-ins="¡Nunca jamás! ">¡Nunca jamás!</li>
-        <li class="ph" data-ins="Yo nunca he ">Yo nunca he…</li>
-        <li class="ph" data-ins="He estado en Barcelona dos veces. ">He estado en… dos veces.</li>
-        <li class="ph" data-ins="¿Y tú? ">¿Y tú?</li>
-      </ul>
-      <p class="warn">⚠︎ <b>me he</b> enamorado · <s>he me enamorado</s></p>
-    </div>
-
     <div class="card gr" id="k-imp">
       <h3><span class="tm2">Pretérito imperfecto</span> <small>antes · la foto</small></h3>
       <div class="fv">
-        <div class="f1"><b class="tm2">Imperfecto = la foto 📷</b>cómo era · qué había · qué hacía siempre</div>
-        <div class="f2"><b class="ti">Indefinido = el vídeo 🎬</b>qué pasó una vez</div>
+        <div class="f1"><b class="tm2">Imperfecto = la foto 📷</b>cómo era · qué había · qué hacía siempre<i class="trs" lang="tr">arka plan: nasıldı, ne vardı (-iyordu, -irdi)</i></div>
+        <div class="f2"><b class="ti">Indefinido = el vídeo 🎬</b>qué pasó una vez<i class="trs" lang="tr">olay: ne oldu (-di)</i></div>
       </div>
       <table class="cj imp">
         <thead><tr><th></th><th class="big">-ar</th><th class="big">-er / -ir</th></tr></thead>
@@ -615,93 +634,10 @@ ul,ol{margin:0;padding:0;list-style:none}
       <p class="warn">⚠︎ Antes <b class="tm2">iba</b> a yoga los lunes (siempre) · Ayer <b class="ti">fui</b> a yoga (una vez)</p>
     </div>
 
-    <div class="card gr" id="k-ii">
-      <h3><span class="tm2">Imperfecto</span> o <span class="ti">indefinido</span> <small>¿la foto o el vídeo?</small></h3>
-      <p class="ii-lead">Cuando cuentas algo del pasado, alternas dos cosas: <b class="tm2">el escenario</b> (la foto) y <b class="ti">lo que pasó</b> (el vídeo).</p>
-      <div class="ii-duo">
-        <div class="ii-c ii-im">
-          <h4 class="tm2">📷 La foto · imperfecto</h4>
-          <ul>
-            <li>cómo era: <i>El restaurante <b class="tm2">era</b> precioso.</i></li>
-            <li>qué había: <i><b class="tm2">Había</b> mucha gente.</i></li>
-            <li>tiempo, hora: <i><b class="tm2">Hacía</b> frío. <b class="tm2">Eran</b> las dos.</i></li>
-            <li>cómo me sentía: <i><b class="tm2">Estaba</b> cansada.</i></li>
-            <li>costumbres: <i>Siempre <b class="tm2">iba</b> a Bebek.</i></li>
-            <li>acción en curso: <i><b class="tm2">Estaba</b> cenando…</i></li>
-          </ul>
-          <div class="chips"><span class="chip ph" data-ins="antes ">antes</span><span class="chip ph" data-ins="siempre ">siempre</span><span class="chip ph" data-ins="todos los veranos ">todos los veranos</span><span class="chip ph" data-ins="cuando era pequeña, ">cuando era pequeña</span><span class="chip ph" data-ins="mientras ">mientras</span><span class="chip ph" data-ins="normalmente ">normalmente</span></div>
-        </div>
-        <div class="ii-c ii-in">
-          <h4 class="ti">🎬 El vídeo · indefinido</h4>
-          <ul>
-            <li>lo que pasó, en orden: <i><b class="ti">Fui</b>, <b class="ti">pedí</b>, <b class="ti">pagué</b>.</i></li>
-            <li>lo que interrumpe: <i>…cuando <b class="ti">llegó</b> Alvi.</i></li>
-            <li>gente que conocí: <i><b class="ti">Conocí</b> a…</i></li>
-            <li>cuántas veces: <i><b class="ti">Fui</b> a Barcelona dos veces.</i></li>
-            <li>mi opinión final: <i>La fiesta <b class="ti">fue</b> genial.</i></li>
-          </ul>
-          <div class="chips"><span class="chip ph" data-ins="ayer ">ayer</span><span class="chip ph" data-ins="anoche ">anoche</span><span class="chip ph" data-ins="el sábado ">el sábado</span><span class="chip ph" data-ins="de repente ">de repente</span><span class="chip ph" data-ins="una vez ">una vez</span><span class="chip ph" data-ins="en septiembre ">en septiembre</span></div>
-        </div>
-      </div>
-
-      <span class="lab">pregúntate</span>
-      <div class="ii-duo">
-        <div class="ii-c ii-im ii-q">
-          <b class="tm2">¿Es la foto?</b>
-          <ul><li>¿Describo el sitio, la gente, el tiempo, la hora?</li><li>¿Digo cómo me sentía?</li><li>¿En inglés: <i>used to / would</i>?</li><li>¿En inglés: <i>was …-ing</i>?</li></ul>
-          <b class="tm2">Sí → imperfecto</b>
-        </div>
-        <div class="ii-c ii-in ii-q">
-          <b class="ti">¿Es el vídeo?</b>
-          <ul><li>¿Pasó una vez, en un momento concreto?</li><li>¿La historia avanza? (<i>and then…</i>)</li><li>¿Llega «de repente»?</li><li>¿Sé cuántas veces?</li></ul>
-          <b class="ti">Sí → indefinido</b>
-        </div>
-      </div>
-
-      <span class="lab">del inglés al español</span>
-      <p class="ii-small">Ojo: el <i>simple past</i> («I went», «I was») puede ser los dos. Mira la frase entera.</p>
-      <table class="ii-t">
-        <thead><tr><th>In English…</th><th></th><th>Ejemplo</th></tr></thead>
-        <tbody>
-          <tr><td><i>I <b>used to</b> / I <b>would</b></i></td><td><span class="ii-tag im">imp.</span></td><td>En Estambul <b class="tm2">iba</b> al Bósforo.</td></tr>
-          <tr><td><i>I <b>was</b> …<b>-ing</b></i></td><td><span class="ii-tag im">imp.</span></td><td><b class="tm2">Estaba</b> estudiando.</td></tr>
-          <tr><td><i><b>while</b>…</i></td><td><span class="ii-tag im">imp.</span></td><td>Mientras <b class="tm2">esperaba</b>…</td></tr>
-          <tr><td><i><b>when I was</b> a kid / 15</i></td><td><span class="ii-tag im">imp.</span></td><td>Cuando <b class="tm2">tenía</b> quince años…</td></tr>
-          <tr><td><i><b>there was</b> / <b>it was</b> cold</i></td><td><span class="ii-tag im">imp.</span></td><td><b class="tm2">Había</b> gente. <b class="tm2">Hacía</b> frío.</td></tr>
-          <tr><td><i><b>yesterday, last</b> Saturday</i></td><td><span class="ii-tag in">indef.</span></td><td>Anoche <b class="ti">salí</b> de copas.</td></tr>
-          <tr><td><i><b>suddenly</b></i></td><td><span class="ii-tag in">indef.</span></td><td>De repente <b class="ti">vi</b> a mi ex.</td></tr>
-          <tr><td><i><b>once, twice</b></i></td><td><span class="ii-tag in">indef.</span></td><td><b class="ti">Fui</b> a Valencia una vez.</td></tr>
-          <tr><td><i><b>for</b> 3 years (finished)</i></td><td><span class="ii-tag in">indef.</span></td><td><b class="ti">Viví</b> en Estambul … años.</td></tr>
-          <tr><td><i><b>and then</b>…</i></td><td><span class="ii-tag in">indef.</span></td><td>Pagamos y luego <b class="ti">fuimos</b> a…</td></tr>
-        </tbody>
-      </table>
-
-      <span class="lab">estaba… cuando…</span>
-      <div class="ii-when">
-        <div><b class="tm2">fondo · imperfecto</b><span class="ph" data-ins="Estaba en clase en el IE cuando ">Estaba en clase en el IE cuando…</span><span class="ph" data-ins="Estaba cenando con Alvi cuando ">Estaba cenando con Alvi cuando…</span><span class="ph" data-ins="Volvía a Goya en metro cuando ">Volvía a Goya en metro cuando…</span></div>
-        <div><b class="ti">lo que interrumpe · indefinido</b><span class="ph" data-ins="sonó mi móvil. ">…sonó mi móvil.</span><span class="ph" data-ins="empezó a llover. ">…empezó a llover.</span><span class="ph" data-ins="vi a ">…vi a…</span></div>
-      </div>
-
-      <span class="lab">mismo verbo, otra idea</span>
-      <table class="ii-t">
-        <tbody>
-          <tr><td><b class="tm2">conocía</b> = <i>I knew (someone)</i></td><td><b class="ti">conocí</b> = <i>I met (first time)</i></td></tr>
-          <tr><td><b class="tm2">sabía</b> = <i>I knew (something)</i></td><td><b class="ti">supe</b> = <i>I found out</i></td></tr>
-          <tr><td><b class="tm2">tenía</b> = <i>I had (state)</i></td><td><b class="ti">tuve</b> = <i>I got / had (event)</i></td></tr>
-        </tbody>
-      </table>
-
-      <details class="ii-tr" lang="tr"><summary>🇹🇷 Türkçe açıklama · Foto mu, video mu?</summary>
-        <p><b class="tm2">Foto = imperfecto.</b> Geçmişteki sahneyi anlatır: yer nasıldı, hava nasıldı, kim vardı, ne hissediyordun, hep ne yapardın. Türkçedeki <i>-iyordu</i> (ders çalışıyordum) ve alışkanlık bildiren <i>-irdi</i> (her yaz Bodrum'a giderdik) çoğunlukla imperfecto olur.</p>
-        <p><b class="ti">Video = indefinido.</b> Olan olayları sırayla anlatır: ne oldu, sonra ne oldu. Bir kere olan, bitmiş eylemler. Türkçedeki <i>-di</i> gibi: Dün Malasaña'ya gittim, birden eski sevgilimi gördüm.</p>
-        <p><b>Dikkat:</b> Türkçede <i>-di</i> bazen fotoğraf olur. Bir şeyi <b>tarif ediyorsan</b> (<i>güzeldi, soğuktu, kalabalıktı, vardı, yoktu</i>), İspanyolcada <b class="tm2">imperfecto</b>: «Hava soğuktu» = <b class="tm2">Hacía</b> frío · «Çok insan vardı» = <b class="tm2">Había</b> mucha gente · «Param yoktu» = No <b class="tm2">tenía</b> dinero.</p>
-        <p><b>Estaba… cuando…</b>: <i>cuando</i>'dan önceki kısım imperfecto (<i>-iyordum / -irken</i>), sonraki kısım indefinido (<i>-di</i>). Kütüphanede ders çalışırken telefonum çaldı = <b class="tm2">Estaba estudiando</b> cuando <b class="ti">sonó</b> mi móvil.</p>
-        <p>Önemli olan ek değil, anlam: sahne mi, olay mı?</p>
-      </details>
-    </div>
-
     <div class="card k6" id="k-antes">
       <div class="sec"><span class="kick">Bloque 6 · imperfecto + presente</span><h2>Antes y ahora</h2></div>
+      <div class="ant">
+      <div class="ant-l">
       <ul class="ls">
         <li class="ph" data-ins="Antes vivía en Estambul, pero ahora vivo en Madrid. ">Antes vivía en…, pero ahora vivo en…</li>
         <li class="ph" data-ins="Cuando era pequeña, ">Cuando era pequeña, …</li>
@@ -721,88 +657,52 @@ ul,ol{margin:0;padding:0;list-style:none}
         <span class="ph" data-ins="comía "><b>comía</b><span>→</span><em>como</em></span>
         <span class="ph" data-ins="era "><b>era</b><span>→</span><em>es</em></span>
       </div>
+      </div>
+      <div class="ant-r">
+        <div class="ant-ph">
+          <figure><img src="img/antes-arnold-1974.jpg" alt="Arnold Schwarzenegger en 1974, culturista"><figcaption>antes · 1974</figcaption></figure>
+          <figure><img src="img/antes-arnold-2023.jpg" alt="Arnold Schwarzenegger en 2023"><figcaption>ahora · 2023</figcaption></figure>
+        </div>
+        <p class="ant-n">Arnold Schwarzenegger · ¿Qué hacía antes? ¿Cómo era? ¿Y ahora?</p>
+        <div class="chips">
+          <span class="chip ph im" data-ins="Antes era culturista. ">Antes <b>era</b> culturista.</span>
+          <span class="chip ph im" data-ins="Era muy joven y tenía mucho músculo. ">Era joven y <b>tenía</b> mucho músculo.</span>
+          <span class="chip ph im" data-ins="Entrenaba todos los días. "><b>Entrenaba</b> todos los días.</span>
+          <span class="chip ph im" data-ins="Ganaba muchos concursos. "><b>Ganaba</b> muchos concursos.</span>
+          <span class="chip ph pr" data-ins="Ahora es actor. ">Ahora <b>es</b> actor.</span>
+          <span class="chip ph pr" data-ins="Ahora tiene el pelo gris. ">Ahora <b>tiene</b> el pelo gris.</span>
+          <span class="chip ph pr" data-ins="Ahora lleva chaqueta. ">Ahora <b>lleva</b> chaqueta.</span>
+        </div>
+      </div>
+      </div>
     </div>
   </div>
 
   <!-- ================= CENTRE · writing page ================= -->
   <div class="col" id="c-mid">
     <div class="card" id="k-write">
-      <h2>Mis textos</h2>
-      <p>Ocho textos pequeños. Toca un bloque y después una frase del mapa: aparece en ese bloque.</p>
-
+      <h2>Mi texto</h2>
+      <p>Escribe o habla. Toca una frase del mapa y aparece en tu texto. Al final, <b>✓ Corregir</b>.</p>
+      <div class="rec">
+        <button class="recb" id="recBtn" type="button">🎤 Hablar</button>
+        <div class="clk"><span id="clock">0:00</span></div>
+      </div>
+      <p class="note" id="recSt">Pulsa 🎤 y habla en español: lo que dices aparece en tu texto.</p>
+      <p class="live" id="live" aria-live="polite"></p>
+      <audio id="play" controls hidden></audio>
       <div class="wblk w1 on" data-b="1">
-        <div class="wblk-h"><h3><span class="n">1</span>Mi semana <small>6–8 frases · presente y pasado</small></h3>
-          <div class="qs"><span>¿Qué haces normalmente?</span><span>¿Qué hiciste el lunes?</span><span>¿Qué comiste?</span><span>¿Cómo fue?</span></div></div>
-        <textarea class="wt" id="draft" lang="es" spellcheck="false" placeholder="Normalmente me levanto a las… Esta semana…"></textarea>
+        <div class="wblk-h"><h3><span class="n">✎</span>Mi texto <small>escribe o habla · lo que quieras</small></h3></div>
+        <textarea class="wt" id="draft" lang="es" spellcheck="false" placeholder="Escribe aquí… o pulsa 🎤 y habla."></textarea>
         <span class="bc"></span>
       </div>
-
-      <div class="wblk w2" data-b="2">
-        <div class="wblk-h"><h3><span class="n">2</span>¿Alguna vez…? <small>4–5 frases · pretérito perfecto</small></h3>
-          <div class="qs"><span>¿Dónde has estado?</span><span>¿Qué no has hecho nunca?</span><span>¿Y tu amiga?</span></div></div>
-        <textarea class="wt" id="d2" lang="es" spellcheck="false" placeholder="He estado en… Nunca he…"></textarea>
-        <span class="bc"></span>
-      </div>
-
-      <div class="wblk w3" data-b="3">
-        <div class="wblk-h"><h3><span class="n">3</span>Mi barrio <small>4–5 frases · hay / no hay / está</small></h3>
-          <div class="qs"><span>¿Qué hay en Goya?</span><span>¿Qué no hay?</span><span>¿Dónde está el Retiro?</span></div></div>
-        <textarea class="wt" id="d3" lang="es" spellcheck="false" placeholder="En mi barrio hay… No hay…"></textarea>
-        <span class="bc"></span>
-      </div>
-
-      <div class="wblk w4" data-b="4">
-        <div class="wblk-h"><h3><span class="n">4</span>Estambul y Madrid: lo más… <small>4–5 frases · superlativo</small></h3>
-          <div class="qs"><span>¿Cuál es el barrio más bonito?</span><span>¿Y el mejor restaurante?</span><span>Busca en Google y escribe</span></div></div>
-        <textarea class="wt" id="d4" lang="es" spellcheck="false" placeholder="Para mí, el mejor restaurante de Estambul es…"></textarea>
-        <span class="bc"></span>
-      </div>
-
-      <div class="wblk w5" data-b="5">
-        <div class="wblk-h"><h3><span class="n">5</span>Me gusta, no me gusta <small>5–6 frases · gustar</small></h3>
-          <div class="qs"><span>¿Qué te gusta de Madrid?</span><span>¿Qué no te gusta nada?</span><span>¿Y a tu padre? ¿Y a tu madre?</span></div></div>
-        <textarea class="wt" id="d5" lang="es" spellcheck="false" placeholder="Me encanta… No me gustan…"></textarea>
-        <span class="bc"></span>
-      </div>
-
-      <div class="wblk w6" data-b="6">
-        <div class="wblk-h"><h3><span class="n">6</span>Antes y ahora <small>4–5 frases · imperfecto + presente</small></h3>
-          <div class="qs"><span>¿Dónde vivías antes?</span><span>¿Qué hacías los domingos en Estambul?</span><span>¿Qué es diferente ahora?</span></div></div>
-        <textarea class="wt" id="d6" lang="es" spellcheck="false" placeholder="Antes vivía en Estambul… Ahora…"></textarea>
-        <span class="bc"></span>
-      </div>
-
-      <div class="wblk w7" data-b="7">
-        <div class="wblk-h"><h3><span class="n">7</span>Mi futuro <small>4–5 frases · futuro simple</small></h3>
-          <div class="qs"><span>¿Dónde vivirás en 2030?</span><span>¿Qué harás después de IE?</span><span>¿Qué idiomas hablarás?</span></div></div>
-        <textarea class="wt" id="d7" lang="es" spellcheck="false" placeholder="El año que viene…"></textarea>
-        <span class="bc"></span>
-      </div>
-
-            <div class="wblk w8" data-b="8">
-        <div class="wblk-h"><h3><span class="n">8</span>Una noche en Malasaña <small>8–12 frases · imperfecto + indefinido (+ perfecto)</small></h3>
-          <div class="qs"><span>Mira las viñetas</span><span>📷 ¿Cómo era? ¿Qué había?</span><span>🎬 ¿Qué pasó?</span><span>Y hoy…</span></div></div>
-        <textarea class="wt" id="d8" lang="es" spellcheck="false" placeholder="Antes, en Estambul… El sábado pasado, a las nueve, estaba en casa…"></textarea>
-        <span class="bc"></span>
-      </div>
-
-      <div class="wbar"><span class="wc" id="wc">0 palabras</span><span class="target">frases cortas: <b>sujeto + verbo + algo</b></span><span style="flex:1"></span>
-        <button class="btn" id="undoBtn" type="button" disabled>↶ Deshacer</button><button class="btn" id="copyBtn" type="button">Copiar</button></div>
-    </div>
-
-    <div class="card gr" id="k-time">
-      <h3>¿Qué tiempo uso? <small>la palabra clave decide</small></h3>
-      <div class="tm">
-        <div><span class="h tp">Presente</span>
-          <div class="chips"><span class="chip ph" data-ins="Normalmente ">normalmente</span><span class="chip ph" data-ins="todos los días ">todos los días</span><span class="chip ph" data-ins="siempre ">siempre</span><span class="chip ph" data-ins="los lunes ">los lunes</span></div></div>
-        <div><span class="h tf">Perfecto</span>
-          <div class="chips"><span class="chip ph" data-ins="Hoy ">hoy</span><span class="chip ph" data-ins="esta mañana ">esta mañana</span><span class="chip ph" data-ins="esta semana ">esta semana</span><span class="chip ph" data-ins="alguna vez ">alguna vez</span><span class="chip ph" data-ins="nunca ">nunca</span></div></div>
-        <div><span class="h ti">Indefinido</span>
-          <div class="chips"><span class="chip ph" data-ins="Ayer ">ayer</span><span class="chip ph" data-ins="anoche ">anoche</span><span class="chip ph" data-ins="el lunes ">el lunes</span><span class="chip ph" data-ins="la semana pasada ">la semana pasada</span><span class="chip ph" data-ins="el sábado ">el sábado</span></div></div>
-        <div><span class="h tm2">Imperfecto</span>
-          <div class="chips"><span class="chip ph" data-ins="Antes ">antes</span><span class="chip ph" data-ins="Cuando era pequeña, ">cuando era pequeña</span><span class="chip ph" data-ins="todos los veranos ">todos los veranos</span><span class="chip ph" data-ins="siempre ">siempre (antes)</span></div></div>
-        <div><span class="h tfu">Futuro</span>
-          <div class="chips"><span class="chip ph" data-ins="Mañana ">mañana</span><span class="chip ph" data-ins="El año que viene ">el año que viene</span><span class="chip ph" data-ins="dentro de cinco años ">dentro de 5 años</span><span class="chip ph" data-ins="en 2030 ">en 2030</span><span class="chip ph" data-ins="algún día ">algún día</span></div></div>
+      <div class="wbar"><span class="wc" id="wc">0 palabras</span><span style="flex:1"></span>
+        <button class="btn" id="undoBtn" type="button" disabled>↶ Deshacer</button><button class="btn" id="clearBtn" type="button">Borrar</button><button class="btn" id="copyBtn" type="button">Copiar</button></div>
+      <button class="fixb" id="fixBtn" type="button">✓ Corregir</button>
+      <div class="fixbox" id="fixBox" hidden>
+        <h4 class="dh">Corrección <small id="fixSum"></small></h4>
+        <div class="fixtext" id="fixText"></div>
+        <ul class="err fixl" id="fixList"></ul>
+        <div class="wbar"><button class="btn main" id="fixApply" type="button">Aplicar las correcciones</button><button class="btn" id="fixClose" type="button">Cerrar</button></div>
       </div>
     </div>
 
@@ -909,36 +809,6 @@ ul,ol{margin:0;padding:0;list-style:none}
       </div>
     </div>
 
-    <div class="card gr" id="k-fut">
-      <h3><span class="tfu">Futuro simple</span> <small>mañana · el año que viene</small></h3>
-      <p class="fu-f">infinitivo + <span class="e">é · ás · á · emos · éis · án</span></p>
-      <table class="cj fut">
-        <thead><tr><th></th><th class="big">viajar</th><th class="big">vivir</th></tr></thead>
-        <tbody>
-          <tr><th>yo</th><td>viajar<span class="e">é</span></td><td>vivir<span class="e">é</span></td></tr>
-          <tr><th>tú</th><td>viajar<span class="e">ás</span></td><td>vivir<span class="e">ás</span></td></tr>
-          <tr><th>él, ella</th><td>viajar<span class="e">á</span></td><td>vivir<span class="e">á</span></td></tr>
-          <tr><th>nosotros</th><td>viajar<span class="e">emos</span></td><td>vivir<span class="e">emos</span></td></tr>
-          <tr><th>vosotros</th><td>viajar<span class="e">éis</span></td><td>vivir<span class="e">éis</span></td></tr>
-          <tr><th>ellos, ellas</th><td>viajar<span class="e">án</span></td><td>vivir<span class="e">án</span></td></tr>
-        </tbody>
-      </table>
-      <span class="lab">irregulares · misma terminación</span>
-      <div class="chips">
-        <span class="chip ph" data-ins="tendré "><b>tendré</b><i>tener</i></span>
-        <span class="chip ph" data-ins="haré "><b>haré</b><i>hacer</i></span>
-        <span class="chip ph" data-ins="podré "><b>podré</b><i>poder</i></span>
-        <span class="chip ph" data-ins="saldré "><b>saldré</b><i>salir</i></span>
-        <span class="chip ph" data-ins="vendré "><b>vendré</b><i>venir</i></span>
-        <span class="chip ph" data-ins="querré "><b>querré</b><i>querer</i></span>
-        <span class="chip ph" data-ins="sabré "><b>sabré</b><i>saber</i></span>
-        <span class="chip ph" data-ins="pondré "><b>pondré</b><i>poner</i></span>
-        <span class="chip ph" data-ins="diré "><b>diré</b><i>decir</i></span>
-        <span class="chip ph" data-ins="habrá "><b>habrá</b><i>hay</i></span>
-      </div>
-      <p class="warn">⚠︎ Tilde: viajar<b class="tfu">é</b>, comer<b class="tfu">á</b>… pero viajar<b class="tfu">emos</b> sin tilde</p>
-    </div>
-
     <div class="card k7" id="k-manana">
       <div class="sec"><span class="kick">Bloque 7 · futuro simple</span><h2>Mi futuro</h2></div>
       <ul class="ls">
@@ -1043,14 +913,14 @@ ul,ol{margin:0;padding:0;list-style:none}
       </div>
       <div class="card" id="k-cred">
         <h3>Fotos <small>Wikimedia Commons</small></h3>
-        <p class="credits">Everest: Luca Galuzzi, CC BY-SA 2.5 · Estambul: SegLig, CC BY 4.0 · Santa Sofía: Arild Vågen, CC BY-SA 3.0 · Prado: Oilisab, CC BY-SA 4.0 · Torre de Cristal: Carlos Delgado, CC BY-SA 3.0 · Retiro: David Adam Kess, CC BY-SA 3.0 · Guepardo: Mark Dumont, CC BY 2.0 · Flamenco: Raymonst3, CC BY-SA 4.0 · Toros: Jan Kranendonk, CC BY-SA 4.0 · Tortilla: Mentxuwiki, CC BY-SA 4.0 · Las Meninas: Diego Velázquez, dominio público · Té: eXploration Etoile, CC0 · Gato: Jakub Hałun, CC BY 4.0 · Simit: «Simit-2x.JPG», CC BY-SA 3.0 · Bernabéu: Zoser, CC BY 4.0 · Concierto: Asaf Antman, CC BY 2.0 · Viñetas: Bebek: Fossa, CC BY-SA 3.0 · Lluvia: Sahilrathod, CC BY-SA 4.0 · Metro de Goya: Draceane, CC BY-SA 4.0 · Plaza de Jesús: The Artian, CC BY 2.0 · Baile: JasonParis, CC BY 2.0 · Bar: PattayaPatrol, CC BY-SA 4.0 · Gran Vía: Márcio Gomes, CC0 · Fundas: Donald Trung Quoc Don, CC BY-SA 4.0</p>
+        <p class="credits">Everest: Luca Galuzzi, CC BY-SA 2.5 · Estambul: SegLig, CC BY 4.0 · Santa Sofía: Arild Vågen, CC BY-SA 3.0 · Prado: Oilisab, CC BY-SA 4.0 · Torre de Cristal: Carlos Delgado, CC BY-SA 3.0 · Retiro: David Adam Kess, CC BY-SA 3.0 · Guepardo: Mark Dumont, CC BY 2.0 · Flamenco: Raymonst3, CC BY-SA 4.0 · Toros: Jan Kranendonk, CC BY-SA 4.0 · Tortilla: Mentxuwiki, CC BY-SA 4.0 · Las Meninas: Diego Velázquez, dominio público · Té: eXploration Etoile, CC0 · Gato: Jakub Hałun, CC BY 4.0 · Simit: «Simit-2x.JPG», CC BY-SA 3.0 · Bernabéu: Zoser, CC BY 4.0 · Concierto: Asaf Antman, CC BY 2.0 · Schwarzenegger 1974: Madison Square Garden Center, dominio público · Schwarzenegger 2023: Raph_PH, CC BY 2.0 · Viñetas: Bebek: Fossa, CC BY-SA 3.0 · Lluvia: Sahilrathod, CC BY-SA 4.0 · Metro de Goya: Draceane, CC BY-SA 4.0 · Plaza de Jesús: The Artian, CC BY 2.0 · Baile: JasonParis, CC BY 2.0 · Bar: PattayaPatrol, CC BY-SA 4.0 · Gran Vía: Márcio Gomes, CC0 · Fundas: Donald Trung Quoc Don, CC BY-SA 4.0</p>
       </div>
     </div>
   </div>
 
 
-  <!-- ================= BOTTOM BAND · contar una historia ================= -->
-  <div id="hist">
+  <!-- ================= FAR LEFT · el pasado ================= -->
+  <div class="col" id="c-past">
     <div class="card gr" id="k-3p">
       <h3>Los tres pasados <small>¿cuándo pasó? · ¿foto o vídeo?</small></h3>
       <p class="p3-r"><b>Regla:</b> la palabra clave decide. Tiempo <b>abierto</b> o experiencia → <b class="tf">perfecto</b> · fecha <b>terminada</b> → <b class="ti">indefinido</b> · <b>costumbre</b> o <b>descripción</b> → <b class="tm2">imperfecto</b></p>
@@ -1079,8 +949,33 @@ ul,ol{margin:0;padding:0;list-style:none}
       </div>
       <p class="p3-s">⚠︎ <b>nunca</b> y <b>siempre</b> van con los dos: <i>Nunca <b class="tf">he estado</b> en Marbella</i> (mi vida, hasta hoy) · <i>En Estambul nunca <b class="tm2">cenaba</b> tarde</i> (antes, costumbre). Y en una historia: <b class="tm2">estaba bailando</b> cuando <b class="ti">vi</b>… = <i>I was dancing when I saw…</i></p>
 
-      <span class="lab">mismo verbo, tres pasados (yo)</span>
-      <table class="ii-t p3v">
+      
+
+      <span class="lab">irregulares</span>
+      <div class="irg">
+        <div class="pc pf"><h4>Perfecto</h4><p class="fm">he, has, ha… + participio</p>
+          <table class="it"><tr><td>abrir</td><td>→</td><td><b>abierto</b></td></tr><tr><td>decir</td><td>→</td><td><b>dicho</b></td></tr><tr><td>escribir</td><td>→</td><td><b>escrito</b></td></tr><tr><td>hacer</td><td>→</td><td><b>hecho</b></td></tr><tr><td>morir</td><td>→</td><td><b>muerto</b></td></tr><tr><td>poner</td><td>→</td><td><b>puesto</b></td></tr><tr><td>romper</td><td>→</td><td><b>roto</b></td></tr><tr><td>ver</td><td>→</td><td><b>visto</b></td></tr><tr><td>volver</td><td>→</td><td><b>vuelto</b></td></tr></table></div>
+        <div class="pc in"><h4>Indefinido</h4><p class="fm">raíz + terminación (sin tilde)</p>
+          <div class="ind3">
+            <table class="it"><tr><td>decir</td><td>→</td><td><b>dij-</b></td></tr><tr><td>estar</td><td>→</td><td><b>estuv-</b></td></tr><tr><td>haber</td><td>→</td><td><b>hub-</b></td></tr><tr><td>hacer</td><td>→</td><td><b>hic- / hiz-</b></td></tr><tr><td>poder</td><td>→</td><td><b>pud-</b></td></tr><tr><td>poner</td><td>→</td><td><b>pus-</b></td></tr><tr><td>querer</td><td>→</td><td><b>quis-</b></td></tr><tr><td>saber</td><td>→</td><td><b>sup-</b></td></tr><tr><td>tener</td><td>→</td><td><b>tuv-</b></td></tr><tr><td>traer</td><td>→</td><td><b>traj-</b></td></tr><tr><td>venir</td><td>→</td><td><b>vin-</b></td></tr></table>
+            <div class="plus">+</div>
+            <table class="it end"><tr><td><b>-e</b></td></tr><tr><td><b>-iste</b></td></tr><tr><td><b>-o</b></td></tr><tr><td><b>-imos</b></td></tr><tr><td><b>-isteis</b></td></tr><tr><td><b>-ieron</b></td></tr></table>
+            <table class="it fui"><tr><th>ir = ser</th></tr><tr><td><b>fui</b></td></tr><tr><td><b>fuiste</b></td></tr><tr><td><b>fue</b></td></tr><tr><td><b>fuimos</b></td></tr><tr><td><b>fuisteis</b></td></tr><tr><td><b>fueron</b></td></tr></table>
+          </div>
+          <p class="fm">dij-, traj- → <b>dijeron, trajeron</b> · hacer → <b>hizo</b></p></div>
+        <div class="pc im"><h4>Imperfecto</h4><p class="fm">solo 3</p>
+          <table class="it imt"><tr><th></th><th>ir</th><th>ser</th><th>ver</th></tr><tr><td>yo</td><td><b>iba</b></td><td><b>era</b></td><td><b>veía</b></td></tr><tr><td>tú</td><td><b>ibas</b></td><td><b>eras</b></td><td><b>veías</b></td></tr><tr><td>él, ella</td><td><b>iba</b></td><td><b>era</b></td><td><b>veía</b></td></tr><tr><td>nosotros</td><td><b>íbamos</b></td><td><b>éramos</b></td><td><b>veíamos</b></td></tr><tr><td>vosotros</td><td><b>ibais</b></td><td><b>erais</b></td><td><b>veíais</b></td></tr><tr><td>ellos</td><td><b>iban</b></td><td><b>eran</b></td><td><b>veían</b></td></tr></table></div>
+      </div>
+
+      <span class="lab">✗ no</span>
+      <div class="p3no">
+        <div><s>Ayer he ido a yoga.</s><b>Ayer <span class="ti">fui</span></b><i>ayer = terminado</i></div>
+        <div><s>Hoy fui al IE.</s><b>Hoy <span class="tf">he ido</span></b><i>en España, hoy = perfecto</i></div>
+        <div><s>El bar fue muy pequeño.</s><b>El bar <span class="tm2">era</span></b><i>describes = la foto</i></div>
+        <div><s>Antes fui a yoga los lunes.</s><b>Antes <span class="tm2">iba</span></b><i>costumbre = <i>used to</i></i></div>
+      </div>
+      <span class="lab">mismo verbo, tres pasados · yo</span>
+      <table class="ii-t p3v sm">
         <thead><tr><th></th><th class="tf">perfecto</th><th class="ti">indefinido</th><th class="tm2">imperfecto</th></tr></thead>
         <tbody>
           <tr><th>ser</th><td>he sido</td><td>fui</td><td>era</td></tr>
@@ -1093,25 +988,125 @@ ul,ol{margin:0;padding:0;list-style:none}
           <tr><th>salir</th><td>he salido</td><td>salí</td><td>salía</td></tr>
         </tbody>
       </table>
-
-      <span class="lab">irregulares</span>
-      <div class="p3c irr">
-        <div class="pc pf"><h4>Perfecto</h4><p class="fm">solo el participio</p><div class="ir2"><span><i>abrir</i> <b>abierto</b></span><span><i>decir</i> <b>dicho</b></span><span><i>escribir</i> <b>escrito</b></span><span><i>hacer</i> <b>hecho</b></span><span><i>morir</i> <b>muerto</b></span><span><i>poner</i> <b>puesto</b></span><span><i>ver</i> <b>visto</b></span><span><i>volver</i> <b>vuelto</b></span></div></div>
-        <div class="pc in"><h4>Indefinido</h4><p class="fm">raíz + <b>-e, -iste, -o, -imos, -isteis, -ieron</b> (sin tilde)</p><div class="ir2"><span><i>decir</i> <b>dij-</b></span><span><i>estar</i> <b>estuv-</b></span><span><i>haber</i> <b>hub-</b></span><span><i>hacer</i> <b>hic- / hiz-</b></span><span><i>poder</i> <b>pud-</b></span><span><i>poner</i> <b>pus-</b></span><span><i>querer</i> <b>quis-</b></span><span><i>saber</i> <b>sup-</b></span><span><i>tener</i> <b>tuv-</b></span><span><i>traer</i> <b>traj-</b></span><span><i>venir</i> <b>vin-</b></span></div>
-          <p class="fm"><i>ir</i> = <i>ser</i>: <b>fui, fuiste, fue, fuimos, fuisteis, fueron</b> · <i>decir, traer</i> → <b>dijeron, trajeron</b> · <i>hacer</i> → <b>hizo</b></p></div>
-        <div class="pc im"><h4>Imperfecto</h4><p class="fm">solo 3</p><div class="ir2 one"><span><i>ir</i> <b>iba, ibas, iba, íbamos, ibais, iban</b></span><span><i>ser</i> <b>era, eras, era, éramos, erais, eran</b></span><span><i>ver</i> <b>veía, veías, veía…</b></span></div></div>
-      </div>
-
-      <span class="lab">✗ no</span>
-      <div class="p3no">
-        <div><s>Ayer he ido a yoga.</s><b>Ayer <span class="ti">fui</span></b><i>ayer = terminado</i></div>
-        <div><s>Hoy fui al IE.</s><b>Hoy <span class="tf">he ido</span></b><i>en España, hoy = perfecto</i></div>
-        <div><s>El bar fue muy pequeño.</s><b>El bar <span class="tm2">era</span></b><i>describes = la foto</i></div>
-        <div><s>Antes fui a yoga los lunes.</s><b>Antes <span class="tm2">iba</span></b><i>costumbre = <i>used to</i></i></div>
-      </div>
       <p class="src">Aula Internacional Plus 2, U10 pp. 141–143 y p. 247 (indefinido = los hechos que hacen avanzar la historia · imperfecto = las circunstancias) · perfecto / indefinido p. 187</p>
     </div>
 
+    <div class="card gr" id="k-ii">
+      <h3><span class="tm2">Imperfecto</span> o <span class="ti">indefinido</span> <small>¿la foto o el vídeo?</small></h3>
+      <p class="ii-lead">Cuando cuentas algo del pasado, alternas dos cosas: <b class="tm2">el escenario</b> (la foto) y <b class="ti">lo que pasó</b> (el vídeo).</p>
+      <div class="ii-duo">
+        <div class="ii-c ii-im">
+          <h4 class="tm2">📷 La foto · imperfecto</h4>
+          <p class="trl" lang="tr">🇹🇷 <b>Arka plan, sahne.</b> Geçmişte her şey nasıldı? Yer, hava, saat, insanlar, ne hissediyordun, ne yapıyordun (<i>-iyordu</i>) ve alışkanlıklar (<i>-irdi</i>). Hikâye durur, etrafa bakarız.</p>
+          <ul>
+            <li>cómo era: <i>El restaurante <b class="tm2">era</b> precioso.</i></li>
+            <li>qué había: <i><b class="tm2">Había</b> mucha gente.</i></li>
+            <li>tiempo, hora: <i><b class="tm2">Hacía</b> frío. <b class="tm2">Eran</b> las dos.</i></li>
+            <li>cómo me sentía: <i><b class="tm2">Estaba</b> cansada.</i></li>
+            <li>costumbres: <i>Siempre <b class="tm2">iba</b> a Bebek.</i></li>
+            <li>acción en curso: <i><b class="tm2">Estaba</b> cenando…</i></li>
+          </ul>
+          <div class="chips"><span class="chip ph" data-ins="antes ">antes</span><span class="chip ph" data-ins="siempre ">siempre</span><span class="chip ph" data-ins="todos los veranos ">todos los veranos</span><span class="chip ph" data-ins="cuando era pequeña, ">cuando era pequeña</span><span class="chip ph" data-ins="mientras ">mientras</span><span class="chip ph" data-ins="normalmente ">normalmente</span></div>
+        </div>
+        <div class="ii-c ii-in">
+          <h4 class="ti">🎬 El vídeo · indefinido</h4>
+          <p class="trl" lang="tr">🇹🇷 <b>Olaylar.</b> Ne oldu, sonra ne oldu? Hikâyeyi ilerletir. Bir kere olan, bitmiş eylemler (<i>-di</i>).</p>
+          <ul>
+            <li>lo que pasó, en orden: <i><b class="ti">Fui</b>, <b class="ti">pedí</b>, <b class="ti">pagué</b>.</i></li>
+            <li>lo que interrumpe: <i>…cuando <b class="ti">llegó</b> Alvi.</i></li>
+            <li>gente que conocí: <i><b class="ti">Conocí</b> a…</i></li>
+            <li>cuántas veces: <i><b class="ti">Fui</b> a Barcelona dos veces.</i></li>
+            <li>mi opinión final: <i>La fiesta <b class="ti">fue</b> genial.</i></li>
+          </ul>
+          <div class="chips"><span class="chip ph" data-ins="ayer ">ayer</span><span class="chip ph" data-ins="anoche ">anoche</span><span class="chip ph" data-ins="el sábado ">el sábado</span><span class="chip ph" data-ins="de repente ">de repente</span><span class="chip ph" data-ins="una vez ">una vez</span><span class="chip ph" data-ins="en septiembre ">en septiembre</span></div>
+        </div>
+      </div>
+
+      <span class="lab">pregúntate</span>
+      <div class="ii-duo">
+        <div class="ii-c ii-im ii-q">
+          <b class="tm2">¿Es la foto?</b>
+          <ul><li>¿Describo el sitio, la gente, el tiempo, la hora?</li><li>¿Digo cómo me sentía?</li><li>¿En inglés: <i>used to / would</i>?</li><li>¿En inglés: <i>was …-ing</i>?</li></ul>
+          <b class="tm2">Sí → imperfecto</b>
+        </div>
+        <div class="ii-c ii-in ii-q">
+          <b class="ti">¿Es el vídeo?</b>
+          <ul><li>¿Pasó una vez, en un momento concreto?</li><li>¿La historia avanza? (<i>and then…</i>)</li><li>¿Llega «de repente»?</li><li>¿Sé cuántas veces?</li></ul>
+          <b class="ti">Sí → indefinido</b>
+        </div>
+      </div>
+
+      <span class="lab">del inglés al español</span>
+      <p class="ii-small">Ojo: el <i>simple past</i> («I went», «I was») puede ser los dos. Mira la frase entera.</p>
+      <table class="ii-t">
+        <thead><tr><th>In English…</th><th></th><th>Ejemplo</th></tr></thead>
+        <tbody>
+          <tr><td><i>I <b>used to</b> / I <b>would</b></i></td><td><span class="ii-tag im">imp.</span></td><td>En Estambul <b class="tm2">iba</b> al Bósforo.</td></tr>
+          <tr><td><i>I <b>was</b> …<b>-ing</b></i></td><td><span class="ii-tag im">imp.</span></td><td><b class="tm2">Estaba</b> estudiando.</td></tr>
+          <tr><td><i><b>while</b>…</i></td><td><span class="ii-tag im">imp.</span></td><td>Mientras <b class="tm2">esperaba</b>…</td></tr>
+          <tr><td><i><b>when I was</b> a kid / 15</i></td><td><span class="ii-tag im">imp.</span></td><td>Cuando <b class="tm2">tenía</b> quince años…</td></tr>
+          <tr><td><i><b>there was</b> / <b>it was</b> cold</i></td><td><span class="ii-tag im">imp.</span></td><td><b class="tm2">Había</b> gente. <b class="tm2">Hacía</b> frío.</td></tr>
+          <tr><td><i><b>yesterday, last</b> Saturday</i></td><td><span class="ii-tag in">indef.</span></td><td>Anoche <b class="ti">salí</b> de copas.</td></tr>
+          <tr><td><i><b>suddenly</b></i></td><td><span class="ii-tag in">indef.</span></td><td>De repente <b class="ti">vi</b> a mi ex.</td></tr>
+          <tr><td><i><b>once, twice</b></i></td><td><span class="ii-tag in">indef.</span></td><td><b class="ti">Fui</b> a Valencia una vez.</td></tr>
+          <tr><td><i><b>for</b> 3 years (finished)</i></td><td><span class="ii-tag in">indef.</span></td><td><b class="ti">Viví</b> en Estambul … años.</td></tr>
+          <tr><td><i><b>and then</b>…</i></td><td><span class="ii-tag in">indef.</span></td><td>Pagamos y luego <b class="ti">fuimos</b> a…</td></tr>
+        </tbody>
+      </table>
+
+      <span class="lab">estaba… cuando…</span>
+      <div class="ii-when">
+        <div><b class="tm2">fondo · imperfecto</b><span class="ph" data-ins="Estaba en clase en el IE cuando ">Estaba en clase en el IE cuando…</span><span class="ph" data-ins="Estaba cenando con Alvi cuando ">Estaba cenando con Alvi cuando…</span><span class="ph" data-ins="Volvía a Goya en metro cuando ">Volvía a Goya en metro cuando…</span></div>
+        <div><b class="ti">lo que interrumpe · indefinido</b><span class="ph" data-ins="sonó mi móvil. ">…sonó mi móvil.</span><span class="ph" data-ins="empezó a llover. ">…empezó a llover.</span><span class="ph" data-ins="vi a ">…vi a…</span></div>
+      </div>
+
+      <span class="lab">mismo verbo, otra idea</span>
+      <table class="ii-t">
+        <tbody>
+          <tr><td><b class="tm2">conocía</b> = <i>I knew (someone)</i></td><td><b class="ti">conocí</b> = <i>I met (first time)</i></td></tr>
+          <tr><td><b class="tm2">sabía</b> = <i>I knew (something)</i></td><td><b class="ti">supe</b> = <i>I found out</i></td></tr>
+          <tr><td><b class="tm2">tenía</b> = <i>I had (state)</i></td><td><b class="ti">tuve</b> = <i>I got / had (event)</i></td></tr>
+        </tbody>
+      </table>
+
+      <details class="ii-tr" lang="tr"><summary>🇹🇷 Türkçe açıklama · Foto mu, video mu?</summary>
+        <p><b class="tm2">Foto = imperfecto.</b> Geçmişteki sahneyi anlatır: yer nasıldı, hava nasıldı, kim vardı, ne hissediyordun, hep ne yapardın. Türkçedeki <i>-iyordu</i> (ders çalışıyordum) ve alışkanlık bildiren <i>-irdi</i> (her yaz Bodrum'a giderdik) çoğunlukla imperfecto olur.</p>
+        <p><b class="ti">Video = indefinido.</b> Olan olayları sırayla anlatır: ne oldu, sonra ne oldu. Bir kere olan, bitmiş eylemler. Türkçedeki <i>-di</i> gibi: Dün Malasaña'ya gittim, birden eski sevgilimi gördüm.</p>
+        <p><b>Dikkat:</b> Türkçede <i>-di</i> bazen fotoğraf olur. Bir şeyi <b>tarif ediyorsan</b> (<i>güzeldi, soğuktu, kalabalıktı, vardı, yoktu</i>), İspanyolcada <b class="tm2">imperfecto</b>: «Hava soğuktu» = <b class="tm2">Hacía</b> frío · «Çok insan vardı» = <b class="tm2">Había</b> mucha gente · «Param yoktu» = No <b class="tm2">tenía</b> dinero.</p>
+        <p><b>Estaba… cuando…</b>: <i>cuando</i>'dan önceki kısım imperfecto (<i>-iyordum / -irken</i>), sonraki kısım indefinido (<i>-di</i>). Kütüphanede ders çalışırken telefonum çaldı = <b class="tm2">Estaba estudiando</b> cuando <b class="ti">sonó</b> mi móvil.</p>
+        <p>Önemli olan ek değil, anlam: sahne mi, olay mı?</p>
+      </details>
+    </div>
+
+    <div class="card k2" id="k-exp">
+      <div class="sec"><span class="kick">Bloque 2 · pretérito perfecto · experiencias</span><h2>Never have I ever</h2><p class="nv-sub">Yo nunca he… · ¿Alguna vez has…?</p></div>
+      <p class="trl tr-b" lang="tr">🇹🇷 <b>Hiç … yaptın mı?</b> Hayatındaki deneyimler için <b class="tf">pretérito perfecto</b>: ne zaman olduğu önemli değil, sadece yaptın mı, yapmadın mı. <i>¿Alguna vez has…?</i> = Hiç …dın mı? · <i>Yo nunca he…</i> = Ben hiç …madım. Hayatında yaptığın garip, çılgın şeyler… ve hiç yapmadıkların!</p>
+      <div class="nv-f"><span class="tf">he · has · ha · hemos · habéis · han</span> + <b class="tf">-ado</b> (-ar) / <b class="tf">-ido</b> (-er, -ir)</div>
+      <div class="ynbox"><div class="ynh"><b>YO NUNCA</b><span>never have I ever · toca y pregunta</span></div>
+        <div class="yns"><span class="yn ph" data-ins="¿Te has enamorado alguna vez? ">¿Te has enamorado alguna vez?</span><span class="yn ph" data-ins="¿Has besado a alguien en la primera cita? ">¿Has besado a alguien en la primera cita?</span><span class="yn ph" data-ins="¿Has tenido una cita por una app? ">¿Has tenido una cita por una app?</span><span class="yn ph" data-ins="¿Has mirado el Instagram de tu ex? ">¿Has mirado el Instagram de tu ex?</span><span class="yn ph" data-ins="¿Has enviado un mensaje a la persona equivocada? ">¿Has enviado un mensaje a la persona equivocada?</span><span class="yn ph" data-ins="¿Has olvidado el nombre de alguien en una cita? ">¿Has olvidado el nombre de alguien en una cita?</span><span class="yn ph" data-ins="¿Has llorado con una película? ">¿Has llorado con una película?</span><span class="yn ph" data-ins="¿Has mentido a tu madre? ">¿Has mentido a tu madre?</span><span class="yn ph" data-ins="¿Has bailado encima de una mesa? ">¿Has bailado encima de una mesa?</span><span class="yn ph" data-ins="¿Has dormido en un aeropuerto? ">¿Has dormido en un aeropuerto?</span><span class="yn ph" data-ins="¿Has cantado en la ducha? ">¿Has cantado en la ducha?</span><span class="yn ph" data-ins="¿Has hecho un vídeo para TikTok? ">¿Has hecho un vídeo para TikTok?</span><span class="yn ph" data-ins="¿Has saltado en paracaídas? ">¿Has saltado en paracaídas?</span><span class="yn ph" data-ins="¿Has comido caracoles? ">¿Has comido caracoles?</span><span class="yn ph" data-ins="¿Has nadado en el mar de noche? ">¿Has nadado en el mar de noche?</span><span class="yn ph" data-ins="¿Has perdido el pasaporte en un viaje? ">¿Has perdido el pasaporte en un viaje?</span><span class="yn ph" data-ins="¿Has conocido a alguien famoso? ">¿Has conocido a alguien famoso?</span><span class="yn ph" data-ins="¿Has ido sola a un concierto? ">¿Has ido sola a un concierto?</span><span class="yn ph" data-ins="¿Has dormido en la playa? ">¿Has dormido en la playa?</span><span class="yn ph" data-ins="¿Has llegado tarde a un examen? ">¿Has llegado tarde a un examen?</span></div></div>
+      <span class="lab">responde</span>
+      <div class="chips nv-a">
+        <span class="chip ph" data-ins="Sí, una vez. ">Sí, una vez.</span>
+        <span class="chip ph" data-ins="Sí, dos veces. ">Sí, dos veces.</span>
+        <span class="chip ph" data-ins="Sí, muchas veces. ">Sí, muchas veces. 🙈</span>
+        <span class="chip ph" data-ins="No, nunca. ">No, nunca.</span>
+        <span class="chip ph" data-ins="Todavía no, pero quiero. ">Todavía no, pero quiero.</span>
+        <span class="chip ph" data-ins="¡Nunca jamás! ">¡Nunca jamás!</span>
+        <span class="chip ph" data-ins="¿Y tú? ">¿Y tú?</span>
+      </div>
+      <span class="lab">ahora pregunta tú</span>
+      <div class="nv-b">
+        <span class="chip ph nv-st" data-ins="¿Alguna vez has ">¿Alguna vez has…</span>
+        <span class="chip ph nv-st" data-ins="Yo nunca he ">Yo nunca he…</span>
+        <span class="chip ph nv-st" data-ins="¿Te has ">¿Te has…</span>
+        <span class="chip ph" data-ins="comido "><b>comido</b><i>comer</i></span><span class="chip ph" data-ins="bebido "><b>bebido</b><i>beber</i></span><span class="chip ph" data-ins="bailado "><b>bailado</b><i>bailar</i></span><span class="chip ph" data-ins="cantado "><b>cantado</b><i>cantar</i></span><span class="chip ph" data-ins="viajado "><b>viajado</b><i>viajar</i></span><span class="chip ph" data-ins="perdido "><b>perdido</b><i>perder</i></span><span class="chip ph" data-ins="ido "><b>ido</b><i>ir</i></span><span class="chip ph" data-ins="hecho "><b>hecho</b><i>hacer</i></span><span class="chip ph" data-ins="visto "><b>visto</b><i>ver</i></span><span class="chip ph" data-ins="dicho "><b>dicho</b><i>decir</i></span><span class="chip ph" data-ins="escrito "><b>escrito</b><i>escribir</i></span><span class="chip ph" data-ins="roto "><b>roto</b><i>romper</i></span><span class="chip ph" data-ins="vuelto "><b>vuelto</b><i>volver</i></span><span class="chip ph" data-ins="puesto "><b>puesto</b><i>poner</i></span><span class="chip ph" data-ins="abierto "><b>abierto</b><i>abrir</i></span>
+      </div>
+      <p class="warn">⚠︎ <b>me he</b> enamorado · <s>he me enamorado</s> · <b>¿te has</b> enamorado? · <s>¿has te…?</s></p>
+    </div>
+  </div>
+
+  <!-- ================= FAR RIGHT · contar una historia ================= -->
+  <div class="col" id="c-story">
     <div class="card k8" id="k-hist">
       <div class="sec"><span class="kick">Bloque 8 · imperfecto + indefinido + perfecto</span><h2>Una noche en Malasaña</h2></div>
       <div class="hw">
@@ -1177,17 +1172,15 @@ ul,ol{margin:0;padding:0;list-style:none}
 <div class="nav">
   <div class="go" id="go">
     <button type="button" data-go="all">Todo</button>
-    <button type="button" data-go="k-write" data-k="w">Mis textos</button>
+    <button type="button" data-go="k-write" data-k="w">Mi texto</button>
     <button type="button" data-go="k-pres" data-k="gr">Presente</button>
     <button type="button" data-go="k-irr" data-k="gr">e→ie · o→ue</button>
-    <button type="button" data-go="k-perf" data-k="gr">Perfecto</button>
-    <button type="button" data-go="k-indef" data-k="gr">Indefinido</button>
     <button type="button" data-go="k-imp" data-k="gr">Imperfecto</button>
     <button type="button" data-go="k-ii" data-k="gr">¿Imp. o indef.?</button>
     <button type="button" data-go="k-3p" data-k="gr">3 pasados</button>
     <button type="button" data-go="k-fut" data-k="gr">Futuro</button>
     <button type="button" data-go="k-sem" data-k="b1">1 · Mi semana</button>
-    <button type="button" data-go="k-exp" data-k="b2">2 · ¿Alguna vez?</button>
+    <button type="button" data-go="k-exp" data-k="b2">Never have I ever</button>
     <button type="button" data-go="k-hay" data-k="b3">3 · Hay</button>
     <button type="button" data-go="k-sup" data-k="b4">4 · Lo más</button>
     <button type="button" data-go="gusta" data-k="b5">5 · Me gusta</button>
@@ -1334,7 +1327,7 @@ function count(t){ return (t.match(WORD)||[]).length; }
 function refresh(ta){
   if(ta){ grow(ta); ta.parentNode.querySelector('.bc').textContent=count(ta.value)?count(ta.value)+' palabras':''; try{localStorage.setItem(P+'-'+ta.id,ta.value);}catch(_){} }
   const n=tas.reduce((a,t)=>a+count(t.value),0);
-  wc.textContent=n+' palabras en total';
+  wc.textContent=n+' palabras';
 }
 tas.forEach(ta=>{
   ta.addEventListener('input',()=>refresh(ta));
@@ -1360,6 +1353,115 @@ document.getElementById('copyBtn').onclick=async()=>{
   catch(_){ cur.focus(); cur.select(); toast('Selecciona y copia'); }
 };
 let tt; function toast(m){ const t=document.getElementById('toast'); t.textContent=m; t.classList.add('on'); clearTimeout(tt); tt=setTimeout(()=>t.classList.remove('on'),1400); }
+
+/* ---- speak: the browser writes what she says (Web Speech API), audio kept in memory to listen back ---- */
+const draft=document.getElementById('draft');
+const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+const recBtn=document.getElementById('recBtn'), clock=document.getElementById('clock'), recSt=document.getElementById('recSt'),
+      live=document.getElementById('live'), play=document.getElementById('play');
+let recOn=false, sr=null, mr=null, stream=null, chunks=[], t0=0, tickT=null, takeWords=0, audioURL=null;
+if(!SR) recSt.textContent='Este navegador no escribe lo que dices (prueba Chrome o Safari). Puedes grabar y escucharte igual.';
+const fmt=sec=>Math.floor(sec/60)+':'+String(Math.floor(sec%60)).padStart(2,'0');
+function tick(){ clock.textContent=fmt((performance.now()-t0)/1000); }
+function appendSpoken(t){
+  t=t.trim(); if(!t) return;
+  t=t.charAt(0).toUpperCase()+t.slice(1); if(!/[.!?…]$/.test(t)) t+='.';
+  const v=draft.value; draft.value=v+(v && !/\s$/.test(v)?' ':'')+t+' ';
+  takeWords+=count(t); caret.delete(draft); refresh(draft);
+}
+function startSR(){
+  if(!SR) return;
+  sr=new SR(); sr.lang='es-ES'; sr.continuous=true; sr.interimResults=true;
+  sr.onresult=e=>{ let tmp=''; for(let i=e.resultIndex;i<e.results.length;i++){ const r=e.results[i]; if(r.isFinal) appendSpoken(r[0].transcript); else tmp+=r[0].transcript; } live.textContent=tmp; };
+  sr.onerror=e=>{ if(e.error==='not-allowed'||e.error==='service-not-allowed') recSt.textContent='Sin permiso: activa el micrófono (y en el iPad, Siri y Dictado).'; };
+  sr.onend=()=>{ live.textContent=''; if(recOn){ try{ sr.start(); }catch(_){} } };
+  try{ sr.start(); }catch(_){}
+}
+async function startRec(){
+  setActive(draft); undo.push([draft,draft.value]); if(undo.length>30) undo.shift(); undoBtn.disabled=false;
+  if(draft.value.trim()) draft.value=draft.value.replace(/\s*$/,'')+'\n\n';
+  takeWords=0; recOn=true; recBtn.classList.add('on'); recBtn.textContent='■ Parar'; recSt.textContent='Te escucho… habla despacio y claro.';
+  t0=performance.now(); tick(); tickT=setInterval(tick,250); startSR();
+  try{
+    stream=await navigator.mediaDevices.getUserMedia({audio:true});
+    if(!recOn){ stream.getTracks().forEach(t=>t.stop()); return; }
+    chunks=[]; mr=new MediaRecorder(stream);
+    mr.ondataavailable=e=>{ if(e.data.size) chunks.push(e.data); };
+    mr.onstop=()=>{ if(audioURL) URL.revokeObjectURL(audioURL); audioURL=URL.createObjectURL(new Blob(chunks,{type:mr.mimeType||'audio/mp4'})); play.src=audioURL; play.hidden=false; };
+    mr.start();
+  }catch(_){ if(!SR){ recSt.textContent='No hay acceso al micrófono.'; stopRec(); } }
+}
+function stopRec(){
+  if(!recOn) return; recOn=false;
+  const sec=(performance.now()-t0)/1000; clearInterval(tickT);
+  try{ sr&&sr.stop(); }catch(_){} try{ mr&&mr.state!=='inactive'&&mr.stop(); }catch(_){} if(stream) stream.getTracks().forEach(t=>t.stop());
+  recBtn.classList.remove('on'); recBtn.textContent='🎤 Hablar otra vez';
+  setTimeout(()=>{ recSt.textContent='Has hablado '+fmt(sec)+(SR?' · '+takeWords+' palabras':'')+(takeWords?' · pulsa ✓ Corregir':''); },600);
+}
+recBtn.onclick=()=>{ recOn?stopRec():startRec(); };
+document.getElementById('clearBtn').onclick=()=>{ if(!draft.value) return; undo.push([draft,draft.value]); undoBtn.disabled=false; draft.value=''; caret.delete(draft); refresh(draft); toast('Borrado · ↶ para recuperarlo'); };
+
+/* ---- correct: Claude through the Supabase function «corregir» (same as Eda's page); if it can't be reached,
+   LanguageTool's free API (the text goes to api.languagetool.org) ---- */
+const FN_URL='https://harjybveicpnqhlkeezk.supabase.co/functions/v1/corregir';
+const FIX_CONTEXT=`Estudiante: Deniz, turca, nivel A1 (empezó de cero), español de España (vosotros). Vive en Madrid, en Goya, y estudia en el IE.
+Tarea: textos cortos, hablados o escritos, sobre su vida: su semana y su rutina (presente), experiencias (pretérito perfecto: ¿alguna vez has…?, yo nunca he…),
+antes y ahora (imperfecto), historias del pasado (indefinido para los hechos, imperfecto para describir), su barrio (hay / está), lo más… (superlativo),
+gustos (me gusta / me gustan) y su futuro (futuro simple). Corrige solo errores reales y explica muy fácil, para nivel A1.`;
+const fixBtn=document.getElementById('fixBtn'), fixBox=document.getElementById('fixBox'), fixText=document.getElementById('fixText'),
+      fixList=document.getElementById('fixList'), fixSum=document.getElementById('fixSum');
+let fixes=[], fixSrc='';
+const esc=t=>t.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+async function aiFixes(t){
+  const ctl=new AbortController(), to=setTimeout(()=>ctl.abort(),60000);
+  try{
+    const r=await fetch(FN_URL,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({text:t,context:FIX_CONTEXT}),signal:ctl.signal});
+    if(!r.ok){ console.warn('corregir: HTTP',r.status); return null; }
+    const d=await r.json(); if(!Array.isArray(d.corrections)) return null;
+    const out=[]; let from=0;
+    for(const c of d.corrections){
+      if(typeof c.from!=='string'||typeof c.to!=='string') continue;
+      let o=t.indexOf(c.from,from); if(o<0) o=t.indexOf(c.from); if(o<0) continue;
+      out.push({o,l:c.from.length,from:c.from,to:c.to,why:String(c.why||'')}); from=o+c.from.length;
+    }
+    return out;
+  }catch(e){ console.warn('corregir: failed',e); return null; } finally{ clearTimeout(to); }
+}
+async function ltFixes(t){
+  const ctl=new AbortController(), to=setTimeout(()=>ctl.abort(),15000);
+  try{
+    const body=new URLSearchParams({text:t,language:'es',disabledCategories:'TYPOGRAPHY,STYLE',disabledRules:'WHITESPACE_RULE,UPPERCASE_SENTENCE_START'});
+    const r=await fetch('https://api.languagetool.org/v2/check',{method:'POST',body,signal:ctl.signal});
+    if(!r.ok) return null;
+    const d=await r.json();
+    return d.matches.filter(m=>m.replacements.length).map(m=>{ const from=t.substr(m.offset,m.length);
+      return {o:m.offset,l:m.length,from,to:m.replacements[0].value,why:m.shortMessage||m.message, skip:m.rule.category.id==='TYPOS'&&/^[A-ZÁÉÍÓÚÑ]/.test(from)}; })
+      .filter(f=>!f.skip && f.to!==f.from);
+  }catch(_){ return null; } finally{ clearTimeout(to); }
+}
+function merge(list){ list.sort((a,b)=>a.o-b.o); const kept=[]; for(const f of list){ if(!kept.some(k=>f.o<k.o+k.l && k.o<f.o+f.l)) kept.push(f); } return kept; }
+function showFixes(t,ai,online){
+  let h='', q=0;
+  for(const f of fixes){ h+=esc(t.slice(q,f.o))+'<s>'+esc(f.from)+'</s><ins>'+esc(f.to)+'</ins>'; q=f.o+f.l; }
+  fixText.innerHTML=h+esc(t.slice(q));
+  fixList.innerHTML=fixes.map(f=>'<li><s>'+esc(f.from)+'</s><span><span class="ok">'+esc(f.to)+'</span><small>'+esc(f.why)+'</small></span></li>').join('');
+  fixSum.textContent=(fixes.length?fixes.length+(fixes.length===1?' corrección':' correcciones'):'¡Sin errores! ✓')+(ai?'':online?' · corrección básica (sin tiempos verbales)':' · sin internet');
+  document.getElementById('fixApply').hidden=!fixes.length; fixBox.hidden=false;
+}
+fixBtn.onclick=async()=>{
+  const t=draft.value; if(!t.trim()){ toast('Primero escribe o habla'); return; }
+  fixBtn.disabled=true; fixBtn.textContent='Corrigiendo… (unos 20 segundos)';
+  const ai=await aiFixes(t); const lt=ai?[]:await ltFixes(t);
+  fixSrc=t; fixes=merge([...(ai||[]),...(lt||[])]); showFixes(t,!!ai,!!(ai||lt));
+  fixBtn.disabled=false; fixBtn.textContent='✓ Corregir otra vez';
+};
+document.getElementById('fixApply').onclick=()=>{
+  if(draft.value!==fixSrc){ toast('Has cambiado el texto: corrige otra vez'); return; }
+  undo.push([draft,draft.value]); undoBtn.disabled=false;
+  let t=draft.value; for(const f of [...fixes].reverse()) t=t.slice(0,f.o)+f.to+t.slice(f.o+f.l);
+  draft.value=t; caret.delete(draft); refresh(draft); fixBox.hidden=true; toast('Corregido · ↶ para volver');
+};
+document.getElementById('fixClose').onclick=()=>{ fixBox.hidden=true; };
 
 
 /* ---- Ask Google: type the English question, show a simple answer card ---- */
