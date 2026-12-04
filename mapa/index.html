@@ -353,6 +353,57 @@ ul,ol{margin:0;padding:0;list-style:none}
 @media (max-width:520px){.top .ttl{display:none}.dict{flex:1}}
 @media (max-width:760px){.dres{position:fixed;left:16px;right:16px;width:auto;top:calc(env(safe-area-inset-top,0px) + 64px)}}
 
+
+/* ---------- bloque 8 · historia con viñetas ---------- */
+:root{--b8:#5d6b1f;--b8-s:#eef1d8}
+#hist{grid-column:1/-1;display:grid;grid-template-columns:1fr 1.9fr;gap:40px;align-items:start}
+.k8 .sec .kick,.k8 h2{color:var(--b8)} .k8{border-top:8px solid var(--b8)}
+.w8 .n{background:var(--b8)} .w8 h3{color:var(--b8)} .w8{background:color-mix(in srgb,var(--b8-s) 55%,var(--surface))}
+.nav .go button[data-k="b8"]{background:var(--b8-s)}
+.p3-r{font-size:19px;background:var(--surface);border-radius:12px;padding:8px 14px}
+.ii-tag.pf{background:var(--per-s);color:var(--per)}
+.p3c{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.pc{background:var(--surface);border-radius:14px;padding:10px 12px 12px;display:grid;gap:8px;align-content:start;border-top:5px solid}
+.pc h4{margin:0;font:700 24px/1.1 var(--display)}
+.pc.pf{border-color:var(--per)} .pc.pf h4,.pc.pf .ex b,.pc.pf .fm b{color:var(--per)} .pc.pf .chip{background:var(--per-s);color:var(--per)}
+.pc.in{border-color:var(--ind)} .pc.in h4,.pc.in .ex b,.pc.in .fm b{color:var(--ind)} .pc.in .chip{background:var(--ind-s);color:var(--ind)}
+.pc.im{border-color:var(--imp)} .pc.im h4,.pc.im .ex b,.pc.im .fm b{color:var(--imp)} .pc.im .chip{background:var(--imp-s);color:var(--imp)}
+.pc .chips{gap:5px} .pc .chip{font-size:15px;padding:2px 9px;border:0}
+.pc p{margin:0;font-size:15px;line-height:1.35} .pc .why{color:var(--muted)} .pc .why span{font-style:italic}
+.pc .en{font-style:italic} .pc .ex{font-size:15px;background:var(--paper);border-radius:8px;padding:5px 8px}
+.p3-s{font-size:16px;margin:0}
+.p3v th,.p3v td{text-align:center} .p3v tbody th{text-align:left;color:var(--muted)}
+.p3v td:nth-child(2){color:var(--per)} .p3v td:nth-child(3){color:var(--ind)} .p3v td:nth-child(4){color:var(--imp)}
+.p3no{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.p3no div{display:grid;gap:2px;background:var(--surface);border-radius:12px;padding:8px 12px;font-size:17px}
+.p3no s{color:#b0453a} .p3no i{color:var(--muted);font-size:15px}
+.src{font-size:14px;color:var(--muted)}
+.hw{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:18px}
+.hw>span>b:first-child{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--b8);color:#fff;font-size:14px;margin-right:4px}
+.cu{display:inline-flex;gap:6px;align-items:baseline;border-radius:999px;padding:3px 12px;font-size:17px;line-height:1.3}
+.cu i{font-style:normal;font-size:14px}
+.cu u{text-decoration-thickness:2px;text-underline-offset:3px;font-weight:700}
+.cu.im{background:var(--imp-s);color:var(--imp)} .cu.in{background:var(--ind-s);color:var(--ind)} .cu.pf{background:var(--per-s);color:var(--per)}
+.vgs{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.vg{display:grid;grid-template-rows:auto 1fr;border:2px solid var(--ink);border-radius:16px;overflow:hidden;background:var(--surface)}
+.vg-art{position:relative;height:170px;display:grid;grid-template-columns:repeat(3,1fr);align-items:center;justify-items:center;padding:30px 10px 26px;border-bottom:2px solid var(--ink)}
+.vg-art .e1{font-size:66px;line-height:1} .vg-art .e2{font-size:50px;line-height:1;margin-top:-30px} .vg-art .e3{font-size:44px;line-height:1;margin-top:30px}
+.vg-art.night{background:linear-gradient(#26345a,#46598a)} .vg-art.metro{background:linear-gradient(#cfd6de,#9eabb8)}
+.vg-art.bar{background:linear-gradient(#7a2f4b,#c0653f)} .vg-art.dark{background:linear-gradient(#1b1b24,#3b3a48)}
+.vg-art.day{background:linear-gradient(#fde7b0,#f7c98a)}
+.vg-n{position:absolute;left:10px;top:8px;width:30px;height:30px;border-radius:50%;background:var(--surface);color:var(--ink);font:700 17px/30px var(--display);text-align:center}
+.vg-h{position:absolute;right:10px;top:9px;background:rgba(255,255,255,.88);border-radius:999px;padding:1px 10px;font:600 14px/1.5 var(--body)}
+.vg-l{position:absolute;left:0;right:0;bottom:0;background:rgba(255,255,255,.88);font:600 15px/1.6 var(--body);text-align:center}
+.vg-c{display:flex;flex-direction:column;gap:6px;padding:12px;align-items:flex-start}
+.vg-hoy{display:grid;grid-template-columns:240px 1fr;border:2px dashed var(--per);border-radius:16px;overflow:hidden;background:var(--surface)}
+.vg-hoy .vg-art{height:120px;grid-template-columns:1fr 1fr;border-bottom:0;border-right:2px dashed var(--per);padding:10px 10px 26px}
+.vg-hoy .vg-c{justify-content:center}
+.kw{font-style:normal;font-weight:800;background:rgba(255,255,255,.75);border-radius:6px;padding:0 4px}
+.vg-antes{border-color:var(--imp)} .vg-antes .vg-art{border-right-color:var(--imp)}
+.vg-why{font-size:15px;color:var(--muted)}
+.vg-m{background:var(--b8-s);border-radius:14px;padding:10px 16px;font-size:18px}
+.vg-m summary{cursor:pointer;font-weight:700;color:var(--b8)}
+.vg-m p{margin:10px 0 0;line-height:1.7}
 </style>
 </head>
 <body>
@@ -670,7 +721,7 @@ ul,ol{margin:0;padding:0;list-style:none}
   <div class="col" id="c-mid">
     <div class="card" id="k-write">
       <h2>Mis textos</h2>
-      <p>Siete textos pequeños. Toca un bloque y después una frase del mapa: aparece en ese bloque.</p>
+      <p>Ocho textos pequeños. Toca un bloque y después una frase del mapa: aparece en ese bloque.</p>
 
       <div class="wblk w1 on" data-b="1">
         <div class="wblk-h"><h3><span class="n">1</span>Mi semana <small>6–8 frases · presente y pasado</small></h3>
@@ -718,6 +769,13 @@ ul,ol{margin:0;padding:0;list-style:none}
         <div class="wblk-h"><h3><span class="n">7</span>Mi futuro <small>4–5 frases · futuro simple</small></h3>
           <div class="qs"><span>¿Dónde vivirás en 2030?</span><span>¿Qué harás después de IE?</span><span>¿Qué idiomas hablarás?</span></div></div>
         <textarea class="wt" id="d7" lang="es" spellcheck="false" placeholder="El año que viene…"></textarea>
+        <span class="bc"></span>
+      </div>
+
+            <div class="wblk w8" data-b="8">
+        <div class="wblk-h"><h3><span class="n">8</span>Una noche en Malasaña <small>8–12 frases · imperfecto + indefinido (+ perfecto)</small></h3>
+          <div class="qs"><span>Mira las viñetas</span><span>📷 ¿Cómo era? ¿Qué había?</span><span>🎬 ¿Qué pasó?</span><span>Y hoy…</span></div></div>
+        <textarea class="wt" id="d8" lang="es" spellcheck="false" placeholder="Antes, en Estambul… El sábado pasado, a las nueve, estaba en casa…"></textarea>
         <span class="bc"></span>
       </div>
 
@@ -983,6 +1041,119 @@ ul,ol{margin:0;padding:0;list-style:none}
     </div>
   </div>
 
+
+  <!-- ================= BOTTOM BAND · contar una historia ================= -->
+  <div id="hist">
+    <div class="card gr" id="k-3p">
+      <h3>Los tres pasados <small>¿cuándo pasó? · ¿foto o vídeo?</small></h3>
+      <p class="p3-r"><b>Regla:</b> la palabra clave decide. Tiempo <b>abierto</b> o experiencia → <b class="tf">perfecto</b> · fecha <b>terminada</b> → <b class="ti">indefinido</b> · <b>costumbre</b> o <b>descripción</b> → <b class="tm2">imperfecto</b></p>
+      <div class="p3c">
+        <div class="pc pf"><h4>Perfecto</h4>
+          <p class="why">life experience · near past<br><span lang="tr">belirsiz zaman · yakın geçmiş</span></p>
+          <div class="chips"><span class="chip ph " data-ins="hoy ">hoy</span><span class="chip ph " data-ins="esta mañana ">esta mañana</span><span class="chip ph " data-ins="esta tarde ">esta tarde</span><span class="chip ph " data-ins="esta semana ">esta semana</span><span class="chip ph " data-ins="este mes ">este mes</span><span class="chip ph " data-ins="este año ">este año</span><span class="chip ph " data-ins="este verano ">este verano</span><span class="chip ph " data-ins="ya ">ya</span><span class="chip ph " data-ins="todavía no ">todavía no</span><span class="chip ph " data-ins="nunca ">nunca</span><span class="chip ph " data-ins="siempre ">siempre</span><span class="chip ph " data-ins="1, 2, 3 veces ">1, 2, 3 veces</span></div>
+          <p class="fm">he, has, ha, hemos, habéis, han + <b>-ado / -ido</b></p>
+          <p class="en">I <b>have eaten</b> · I <b>have been</b></p>
+          <p class="ex">Hoy <b>he comido</b> en Goya. Nunca <b>he estado</b> en Marbella.</p>
+        </div>
+        <div class="pc in"><h4>Indefinido</h4>
+          <p class="why">actions finished, a date<br><span lang="tr">belli bir tarih</span></p>
+          <div class="chips"><span class="chip ph " data-ins="ayer ">ayer</span><span class="chip ph " data-ins="anoche ">anoche</span><span class="chip ph " data-ins="en 2003 ">en 2003</span><span class="chip ph " data-ins="la semana pasada ">la semana pasada</span><span class="chip ph " data-ins="el año pasado ">el año pasado</span><span class="chip ph " data-ins="hace dos años ">hace dos años</span><span class="chip ph " data-ins="el lunes ">el lunes</span><span class="chip ph " data-ins="el martes ">el martes</span></div>
+          <p class="fm"><b>-é, -aste, -ó</b>… · <b>-í, -iste, -ió</b>… · fui, estuve, tuve, hice</p>
+          <p class="en">I <b>ate</b> · I <b>was</b> (once)</p>
+          <p class="ex">Anoche <b>salí</b> con Alvi. En 2023 <b>fui</b> a Valencia.</p>
+        </div>
+        <div class="pc im"><h4>Imperfecto</h4>
+          <p class="why">used to · habits · repetition · describe<br><span lang="tr">-irdi · -iyordu</span></p>
+          <div class="chips"><span class="chip ph " data-ins="antes ">antes</span><span class="chip ph " data-ins="cada mes ">cada mes</span><span class="chip ph " data-ins="cada año ">cada año</span><span class="chip ph " data-ins="los lunes ">los lunes</span><span class="chip ph " data-ins="todos los lunes ">todos los lunes</span><span class="chip ph " data-ins="todos los años ">todos los años</span><span class="chip ph " data-ins="siempre ">siempre</span><span class="chip ph " data-ins="nunca ">nunca</span></div>
+          <p class="fm"><b>-aba</b> · <b>-ía</b> · iba, era, veía</p>
+          <p class="en">I <b>was eating</b> · I <b>used to</b> run</p>
+          <p class="ex">Antes <b>iba</b> a yoga los lunes. El bar <b>era</b> pequeño.</p>
+        </div>
+      </div>
+      <p class="p3-s">⚠︎ <b>nunca</b> y <b>siempre</b> van con los dos: <i>Nunca <b class="tf">he estado</b> en Marbella</i> (mi vida, hasta hoy) · <i>En Estambul nunca <b class="tm2">cenaba</b> tarde</i> (antes, costumbre). Y en una historia: <b class="tm2">estaba bailando</b> cuando <b class="ti">vi</b>… = <i>I was dancing when I saw…</i></p>
+
+      <span class="lab">mismo verbo, tres pasados (yo)</span>
+      <table class="ii-t p3v">
+        <thead><tr><th></th><th class="tf">perfecto</th><th class="ti">indefinido</th><th class="tm2">imperfecto</th></tr></thead>
+        <tbody>
+          <tr><th>ser</th><td>he sido</td><td>fui</td><td>era</td></tr>
+          <tr><th>estar</th><td>he estado</td><td>estuve</td><td>estaba</td></tr>
+          <tr><th>ir</th><td>he ido</td><td>fui</td><td>iba</td></tr>
+          <tr><th>tener</th><td>he tenido</td><td>tuve</td><td>tenía</td></tr>
+          <tr><th>hacer</th><td>he hecho</td><td>hice</td><td>hacía</td></tr>
+          <tr><th>hay</th><td>ha habido</td><td>hubo</td><td>había</td></tr>
+          <tr><th>comer</th><td>he comido</td><td>comí</td><td>comía</td></tr>
+          <tr><th>salir</th><td>he salido</td><td>salí</td><td>salía</td></tr>
+        </tbody>
+      </table>
+
+      <span class="lab">✗ no</span>
+      <div class="p3no">
+        <div><s>Ayer he ido a yoga.</s><b>Ayer <span class="ti">fui</span></b><i>ayer = terminado</i></div>
+        <div><s>Hoy fui al IE.</s><b>Hoy <span class="tf">he ido</span></b><i>en España, hoy = perfecto</i></div>
+        <div><s>El bar fue muy pequeño.</s><b>El bar <span class="tm2">era</span></b><i>describes = la foto</i></div>
+        <div><s>Antes fui a yoga los lunes.</s><b>Antes <span class="tm2">iba</span></b><i>costumbre = <i>used to</i></i></div>
+      </div>
+      <p class="src">Aula Internacional Plus 2, U10 pp. 141–143 y p. 247 (indefinido = los hechos que hacen avanzar la historia · imperfecto = las circunstancias) · perfecto / indefinido p. 187</p>
+    </div>
+
+    <div class="card k8" id="k-hist">
+      <div class="sec"><span class="kick">Bloque 8 · imperfecto + indefinido + perfecto</span><h2>Una noche en Malasaña</h2></div>
+      <div class="hw">
+        <span><b>1</b> Mira la viñeta.</span>
+        <span><b>2</b> <span class="cu im"><i>📷</i>la foto</span> → describe con <b class="tm2">imperfecto</b>.</span>
+        <span><b>3</b> <span class="cu in"><i>🎬</i>el vídeo</span> → cuenta lo que pasó con <b class="ti">indefinido</b>.</span>
+        <span><b>4</b> Conjuga tú el verbo <u>subrayado</u> y une con un conector.</span>
+      </div>
+      <div class="chips">
+        <span class="chip ph" data-ins="Antes, en Estambul, ">Antes, en Estambul,</span>
+        <span class="chip ph" data-ins="El sábado pasado, ">El sábado pasado,</span>
+        <span class="chip ph" data-ins="Primero ">Primero</span>
+        <span class="chip ph" data-ins="Luego ">Luego</span>
+        <span class="chip ph" data-ins="Entonces ">Entonces</span>
+        <span class="chip ph" data-ins="En ese momento ">En ese momento</span>
+        <span class="chip ph" data-ins="De repente, ">De repente,</span>
+        <span class="chip ph" data-ins="Por suerte, ">Por suerte,</span>
+        <span class="chip ph" data-ins="Al final, ">Al final,</span>
+      </div>
+      <div class="vg-hoy vg-antes">
+        <div class="vg-art night"><span class="e1">🌉</span><span class="e2">🍸</span><span class="vg-l">antes, en Estambul…</span></div>
+        <div class="vg-c"><span class='cu im'><i>📷</i><span><em class='kw'>antes</em>, <em class='kw'>los sábados</em> (yo) <em class='kw'>siempre</em> <u>salir</u> por Bebek</span></span><span class='cu im'><i>📷</i><span>(yo) <em class='kw'>nunca</em> <u>perder</u> nada</span></span><span class="vg-why">costumbre = <i>used to</i> → <b class="tm2">imperfecto</b></span></div>
+      </div>
+      <div class="vgs">
+        <div class="vg">
+          <div class="vg-art night"><span class="vg-n">1</span><span class="vg-h">el sábado pasado · 21:00</span><span class="e1">🛋️</span><span class="e2">🌧️</span><span class="e3">🕘</span><span class="vg-l">en casa, en Goya</span></div>
+          <div class="vg-c"><span class='cu im'><i>📷</i><span><u>ser</u> las nueve</span></span><span class='cu im'><i>📷</i><span><u>llover</u></span></span><span class='cu im'><i>📷</i><span>(yo) <u>estar</u> cansada</span></span><span class='cu in'><i>🎬</i><span><em class='kw'>el sábado pasado</em> Alvi <u>llamarme</u></span></span><span class='cu in'><i>🎬</i><span>(nosotros) <u>quedar</u> en Malasaña</span></span></div>
+        </div>
+        <div class="vg">
+          <div class="vg-art metro"><span class="vg-n">2</span><span class="vg-h">22:00</span><span class="e1">🚇</span><span class="e2">☂️</span><span class="e3">👥</span><span class="vg-l">el metro</span></div>
+          <div class="vg-c"><span class='cu in'><i>🎬</i><span>(yo) <u>coger</u> el metro en Goya</span></span><span class='cu im'><i>📷</i><span><u>haber</u> mucha gente</span></span><span class='cu im'><i>📷</i><span>todos <u>llevar</u> paraguas</span></span><span class='cu in'><i>🎬</i><span>(yo) <u>llegar</u> a Tribunal a las diez</span></span></div>
+        </div>
+        <div class="vg">
+          <div class="vg-art bar"><span class="vg-n">3</span><span class="vg-h">22:30</span><span class="e1">🍷</span><span class="e2">🎶</span><span class="e3">🕺</span><span class="vg-l">un bar pequeño</span></div>
+          <div class="vg-c"><span class='cu im'><i>📷</i><span>el bar <u>ser</u> pequeño y bonito</span></span><span class='cu im'><i>📷</i><span><u>haber</u> música de los ochenta</span></span><span class='cu im'><i>📷</i><span>la gente <u>bailar</u></span></span><span class='cu in'><i>🎬</i><span>(nosotros) <u>pedir</u> dos vinos</span></span><span class='cu in'><i>🎬</i><span>(nosotros) <u>conocer</u> a unos chicos italianos</span></span></div>
+        </div>
+        <div class="vg">
+          <div class="vg-art bar"><span class="vg-n">4</span><span class="vg-h">00:30</span><span class="e1">💃</span><span class="e2">👜</span><span class="e3">❓</span><span class="vg-l">¡el móvil!</span></div>
+          <div class="vg-c"><span class='cu im'><i>📷</i><span>(yo) <u>estar</u> bailando…</span></span><span class='cu in'><i>🎬</i><span>…cuando, <em class='kw'>de repente</em>, (yo) <u>abrir</u> el bolso</span></span><span class='cu im'><i>📷</i><span>¡el móvil no <u>estar</u> ahí!</span></span></div>
+        </div>
+        <div class="vg">
+          <div class="vg-art dark"><span class="vg-n">5</span><span class="vg-h">00:45</span><span class="e1">🔦</span><span class="e2">🪑</span><span class="e3">😰</span><span class="vg-l">a buscar</span></div>
+          <div class="vg-c"><span class='cu im'><i>📷</i><span>(yo) <u>estar</u> muy nerviosa</span></span><span class='cu im'><i>📷</i><span>el bar <u>estar</u> oscuro</span></span><span class='cu in'><i>🎬</i><span>(nosotros) <u>buscar</u> debajo de las mesas</span></span><span class='cu in'><i>🎬</i><span>(yo) <u>preguntar</u> al camarero</span></span></div>
+        </div>
+        <div class="vg">
+          <div class="vg-art night"><span class="vg-n">6</span><span class="vg-h">03:00</span><span class="e1">🙌</span><span class="e2">📱</span><span class="e3">🚕</span><span class="vg-l">el final</span></div>
+          <div class="vg-c"><span class='cu in'><i>🎬</i><span><em class='kw'>al final</em> el camarero <u>darme</u> el móvil</span></span><span class='cu im'><i>📷</i><span>¡<u>estar</u> en la barra!</span></span><span class='cu im'><i>📷</i><span><u>ser</u> las tres</span></span><span class='cu in'><i>🎬</i><span>(yo) <u>volver</u> a casa en taxi</span></span><span class='cu in'><i>🎬</i><span>la noche <u>ser</u> genial</span></span></div>
+        </div>
+      </div>
+      <div class="vg-hoy">
+        <div class="vg-art day"><span class="e1">🛍️</span><span class="e2">📱</span><span class="vg-l">y hoy…</span></div>
+        <div class="vg-c"><span class='cu pf'><i>🕒</i><span><em class='kw'>hoy</em> (yo) <u>comprar</u> una funda con cuerda para el móvil 😅</span></span><span class='cu pf'><i>🕒</i><span><em class='kw'>esta semana</em> (yo) no <u>salir</u> de noche</span></span><span class="vg-why">hoy, esta semana = tiempo abierto → <b class="tf">perfecto</b></span></div>
+      </div>
+      <details class="vg-m"><summary>✓ Mi versión (léela después de escribir)</summary><p>Antes, en Estambul, los sábados siempre <b class='tm2'>salía</b> por Bebek y nunca <b class='tm2'>perdía</b> nada.<br>El sábado pasado, a las nueve de la noche, <b class='tm2'>estaba</b> en casa, en Goya. <b class='tm2'>Llovía</b> y <b class='tm2'>estaba</b> cansada. Entonces Alvi me <b class='ti'>llamó</b> y <b class='ti'>quedamos</b> en Malasaña.<br><b class='ti'>Cogí</b> el metro en Goya. <b class='tm2'>Había</b> mucha gente y todos <b class='tm2'>llevaban</b> paraguas. <b class='ti'>Llegué</b> a Tribunal a las diez.<br>El bar <b class='tm2'>era</b> pequeño y bonito, <b class='tm2'>había</b> música de los ochenta y la gente <b class='tm2'>bailaba</b>. <b class='ti'>Pedimos</b> dos vinos y <b class='ti'>conocimos</b> a unos chicos italianos.<br>A las doce y media <b class='tm2'>estaba</b> bailando cuando, de repente, <b class='ti'>abrí</b> el bolso: ¡el móvil no <b class='tm2'>estaba</b>!<br><b class='tm2'>Estaba</b> muy nerviosa y el bar <b class='tm2'>estaba</b> oscuro. <b class='ti'>Buscamos</b> debajo de las mesas y <b class='ti'>pregunté</b> al camarero.<br>Al final, el camarero me <b class='ti'>dio</b> el móvil: ¡<b class='tm2'>estaba</b> en la barra! <b class='tm2'>Eran</b> las tres cuando <b class='ti'>volví</b> a casa en taxi. La noche <b class='ti'>fue</b> genial.<br>Hoy <b class='tf'>he comprado</b> una funda con cuerda para el móvil 😅 y esta semana no <b class='tf'>he salido</b> de noche.</p></details>
+    </div>
+  </div>
+
 </div>
 </div>
 
@@ -996,6 +1167,7 @@ ul,ol{margin:0;padding:0;list-style:none}
     <button type="button" data-go="k-indef" data-k="gr">Indefinido</button>
     <button type="button" data-go="k-imp" data-k="gr">Imperfecto</button>
     <button type="button" data-go="k-ii" data-k="gr">¿Imp. o indef.?</button>
+    <button type="button" data-go="k-3p" data-k="gr">3 pasados</button>
     <button type="button" data-go="k-fut" data-k="gr">Futuro</button>
     <button type="button" data-go="k-sem" data-k="b1">1 · Mi semana</button>
     <button type="button" data-go="k-exp" data-k="b2">2 · ¿Alguna vez?</button>
@@ -1004,6 +1176,7 @@ ul,ol{margin:0;padding:0;list-style:none}
     <button type="button" data-go="gusta" data-k="b5">5 · Me gusta</button>
     <button type="button" data-go="k-antes" data-k="b6">6 · Antes y ahora</button>
     <button type="button" data-go="k-manana" data-k="b7">7 · Mi futuro</button>
+    <button type="button" data-go="k-hist" data-k="b8">8 · Una historia</button>
     <button type="button" data-go="k-cn" data-k="cn">Conectores</button>
     <button type="button" data-go="k-google" data-k="b4">Ask Google</button>
   </div>
